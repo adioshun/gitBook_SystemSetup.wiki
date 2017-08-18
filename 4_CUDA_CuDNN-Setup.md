@@ -27,45 +27,9 @@ if ! dpkg-query -W cuda; then
 fi
 ```
 
-
-
 ---
-## 0. NVIDIA 드라이버 설치 
-- CUDA를 지원하는 nvidia [GPU확인](https://developer.nvidia.com/cuda-gpus)
+## 0. NVIDIA 드라이버 설치 확인 : `cat /proc/driver/nvidia/version`
 
-- nvidia graphic driver [설치](http://www.nvidia.com/Download/index.aspx?lang=en-us) 
-	- 드라이버확인 cat /proc/driver/nvidia/version
-	- [Nvidia Driver Instalation](https://goo.gl/kfzWfJ) 
-
-### 0.0 
-```
-sudo add-apt-repository -y ppa:xorg-edgers/ppa -y
-sudo apt-get update
-sudo apt-get install nvidia-current
-
-sudo apt purge nvidia-*
-sudo add-apt-repository ppa:graphics-drivers/ppa
-sudo apt update
-sudo apt install nvidia-381
-# cd /usr/lib/nvidia-xxxx 로 확인 가능 
-```
-
-
-### 0.1 For Ubuntu 14.04
-```
-CUDA_REPO_PKG=http://developer.download.nvidia.com/compute/cuda/repos/ubuntu1404/x86_64/cuda-repo-ubuntu1404_8.0.61-1_amd64.deb
-ML_REPO_PKG=http://developer.download.nvidia.com/compute/machine-learning/repos/ubuntu1404/x86_64/nvidia-machine-learning-repo-ubuntu1404_4.0-2_amd64.deb
-```
-### 0.2 For Ubuntu 16.04
-```
-CUDA_REPO_PKG=http://developer.download.nvidia.com/compute/cuda/repos/ubuntu1604/x86_64/cuda-repo-ubuntu1604_8.0.61-1_amd64.deb
-ML_REPO_PKG=http://developer.download.nvidia.com/compute/machine-learning/repos/ubuntu1604/x86_64/nvidia-machine-learning-repo-ubuntu1604_1.0.0-1_amd64.deb
-```
-### 0.3 Install repo packages
-```
-wget "$CUDA_REPO_PKG" -O /tmp/cuda-repo.deb && sudo dpkg -i /tmp/cuda-repo.deb && rm -f /tmp/cuda-repo.deb
-wget "$ML_REPO_PKG" -O /tmp/ml-repo.deb && sudo dpkg -i /tmp/ml-repo.deb && rm -f /tmp/ml-repo.deb
-```
 
 ---
 
@@ -142,3 +106,38 @@ sudo ln -s /usr/lib/nvidia-375/libEGL.so.375.39 /usr/lib/nvidia-375/libEGL.so.1
 sudo ln -s /usr/lib32/nvidia-375/libEGL.so.375.39 /usr/lib32/nvidia-375/libEGL.so.1
 ```
 ---
+### [참고] 드라이버 설치 
+
+- nvidia graphic driver [설치](http://www.nvidia.com/Download/index.aspx?lang=en-us) 
+
+- [Nvidia Driver Instalation](https://goo.gl/kfzWfJ) 
+
+
+```
+sudo add-apt-repository -y ppa:xorg-edgers/ppa -y
+sudo apt-get update
+sudo apt-get install nvidia-current
+
+sudo apt purge nvidia-*
+sudo add-apt-repository ppa:graphics-drivers/ppa
+sudo apt update
+sudo apt install nvidia-381
+# cd /usr/lib/nvidia-xxxx 로 확인 가능 
+```
+
+
+### 0.1 For Ubuntu 14.04
+```
+CUDA_REPO_PKG=http://developer.download.nvidia.com/compute/cuda/repos/ubuntu1404/x86_64/cuda-repo-ubuntu1404_8.0.61-1_amd64.deb
+ML_REPO_PKG=http://developer.download.nvidia.com/compute/machine-learning/repos/ubuntu1404/x86_64/nvidia-machine-learning-repo-ubuntu1404_4.0-2_amd64.deb
+```
+### 0.2 For Ubuntu 16.04
+```
+CUDA_REPO_PKG=http://developer.download.nvidia.com/compute/cuda/repos/ubuntu1604/x86_64/cuda-repo-ubuntu1604_8.0.61-1_amd64.deb
+ML_REPO_PKG=http://developer.download.nvidia.com/compute/machine-learning/repos/ubuntu1604/x86_64/nvidia-machine-learning-repo-ubuntu1604_1.0.0-1_amd64.deb
+```
+### 0.3 Install repo packages
+```
+wget "$CUDA_REPO_PKG" -O /tmp/cuda-repo.deb && sudo dpkg -i /tmp/cuda-repo.deb && rm -f /tmp/cuda-repo.deb
+wget "$ML_REPO_PKG" -O /tmp/ml-repo.deb && sudo dpkg -i /tmp/ml-repo.deb && rm -f /tmp/ml-repo.deb
+```
