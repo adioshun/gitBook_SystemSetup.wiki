@@ -146,9 +146,18 @@ Pillow>=2.3.0
 
 ---
 
-#### Spyder remote kernel connection
+## 4. Spyter
+### 4.1 Spyder remote kernel connection
 1. In jupyter run `%connect_info'
 2. save it as `kernel.json`
 3. Run spyder -
 
 참고 : http://stackoverflow.com/questions/39007571/running-jupyter-with-multiple-python-and-ipython-paths
+
+## 5. Pycharm
+
+### 5.1 Run line-by-line 
+
+- `Execute Selection in console`
+
+- Settings - go to Keymap - Search for `Execute Selection in Console` -  `Crl+Enter`
