@@ -33,6 +33,8 @@ sudo curl -L https://raw.github.com/robbyrussell/oh-my-zsh/master/tools/install.
 
 > [oh-my-zsh](https://nolboo.kim/blog/2015/08/21/oh-my-zsh/)
 
+[삭제 스크립트](https://github.com/robbyrussell/oh-my-zsh/blob/master/tools/uninstall.sh)
+
 ---
 
 ## TMUX
