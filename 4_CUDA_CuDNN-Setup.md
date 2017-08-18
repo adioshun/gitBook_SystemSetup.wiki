@@ -28,15 +28,15 @@ fi
 ```
 
 ---
-## 0. NVIDIA 드라이버 설치 확인 : `cat /proc/driver/nvidia/version`
-
-
----
 
 ## 1. CUDA설치 
 
 
+
 ### 1.0 사전 작업 
+
+> NVIDIA 드라이버 설치 확인 : `cat /proc/driver/nvidia/version`
+
 ```
 sudo apt-get install build-essential
 sudo apt-get update
