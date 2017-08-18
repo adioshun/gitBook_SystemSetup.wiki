@@ -7,33 +7,6 @@
 apt-get install -y python3-pip python3-dev
 pip3 install --upgrade pip
 ```
-- OpenCV + jupyter
-```bash
-pip3 install opencv_python ipython jupyter
-```
-
--Tensorflow 설치
-```bash
-export TF_BINARY_URL=https://storage.googleapis.com/tensorflow/linux/cpu/tensorflow-0.12.1-cp34-cp34m-linux_x86_64.whl
-pip3 install --ignore-installed --upgrade $TF_BINARY_URL
-```
-
--Tensorflow(GPU) 설치
-
-> CUDA installation : [외부링크참고](https://github.com/adioshun/Blog_Jekyll/blob/master/2017-07-18-CUDA_CuDNN_Installation.md)
-
-```bash
-apt-get install -y libcupti-dev  #에러발생 "/sbin/ldconfig.real: /usr/lib/nvidia-375/libEGL.so.1 is not a symbolic link"
-apt-get install -y python3-pip python3-dev
-pip3 install tensorflow-gpu
-pip3 install --upgrade pip
-```
-
-> libcudnn.so.5: cannot open shared object file 
-> - ldconfig -v 로해당라이브러리위치확인
-> - LD_LIBRARY_PATH="/usr/local/cuda-8.0/targets/x86_64-linux/lib
-> - export LD_LIBRARY_PATH
-> - echo $LD_LIBRARY_PATH
 
 - 기타패키지:
 ```bash
@@ -59,10 +32,13 @@ wget https://repo.continuum.io/archive/Anaconda2-4.4.0-Linux-x86_64.sh
 bash Anaconda2-4.4.0-Linux-x86_64.sh 
 ```
 
+## 3. OpenCV
+
 - OpenCv 
 ```bash
 # python3
 conda install -c https://conda.binstar.org/menpo opencv3 #conda install -c menpo opencv3=3.2.0
+pip3 install opencv_python
 
 #pytbon2
 pip install opencv_python
@@ -71,7 +47,7 @@ pip install opencv_python
 ```
 - Jupyter :`conda install -y ipython jupyter`
 
-- Tensorflow 설치:`conda install -c conda-forge tensorflow`
+- 
 
 - 기타패키지 : `conda install -y scipy matplotlib scikit-learn scikit-image keras pandas `
 
