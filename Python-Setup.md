@@ -161,3 +161,5 @@ Pillow>=2.3.0
 - `Execute Selection in console`
 
 - Settings - go to Keymap - Search for `Execute Selection in Console` -  `Crl+Enter`
+
+> [PyCharm 5.x CE 에서 알아두면 좋을 기능들 정리.](http://blog.naver.com/passion053/220684364208)
