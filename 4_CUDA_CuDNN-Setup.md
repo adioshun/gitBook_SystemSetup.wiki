@@ -81,11 +81,19 @@ echo "export PATH=/usr/local/cuda/bin/:\$PATH; export LD_LIBRARY_PATH=/usr/local
 
 CUDA설치 확인 : nvcc -v
 
+### 1.4 삭제 
+
+`apt-get purge cuda`
+
+`/usr/local/cuda/uninstall.xx.sh`
 ---
 ## 2. cuDNN 설치 
 
 ### 2.1 소스코드 설치 cuDNN v6.0 Library for Linux
 - Download : https://developer.nvidia.com/cudnn ->  cuDNN 5.1 (August 10, 2016) for CUDA 8.0
+
+
+
 
 ```
 wget http://developer.download.nvidia.com/compute/redist/cudnn/v6.0/cudnn-8.0-linux-x64-v6.0.tgz
@@ -104,6 +112,10 @@ sudo mv /usr/lib32/nvidia-375/libEGL.so.1 /usr/lib32/nvidia-375/libEGL.so.1.org
 sudo ln -s /usr/lib/nvidia-375/libEGL.so.375.39 /usr/lib/nvidia-375/libEGL.so.1
 sudo ln -s /usr/lib32/nvidia-375/libEGL.so.375.39 /usr/lib32/nvidia-375/libEGL.so.1
 ```
+
+## 2.2 삭제 
+
+해당 볼더 제거 
 ---
 ### [참고] 드라이버 설치 
 
