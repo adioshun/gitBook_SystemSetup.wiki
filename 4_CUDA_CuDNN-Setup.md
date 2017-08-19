@@ -35,10 +35,13 @@ fi
 
 ### 1.0 사전 작업 
 
-> NVIDIA 드라이버 설치 확인 : `cat /proc/driver/nvidia/version`
+> NVIDIA 드라이버 설치 확인 : `cat /proc/driver/nvidia/version` , `nvcc --version`
 
 ```
+sudo apt-get update
 sudo apt-get install build-essential
+sudo apt-get install libprotobuf-dev libleveldb-dev libsnappy-dev libopencv-dev libhdf5-serial-dev protobuf-compiler
+sudo apt-get install --no-install-recommends libboost-all-dev
 sudo apt-get update
 sudo apt-get install linux-generic (VM 사용시 설치) 
 
@@ -61,6 +64,7 @@ wget https://developer.nvidia.com/compute/cuda/8.0/Prod2/local_installers/cuda-r
 sudo dpkg -i cuda-repo-ubuntu1604_8.0.61-1_amd64.deb
 sudo apt-get update
 sudo apt-get install cuda
+echo "export PATH=/usr/local/cuda/bin/:\$PATH; export LD_LIBRARY_PATH=/usr/local/cuda/lib64/:\$LD_LIBRARY_PATH; " >>~/.bashrc && source ~/.bashrc
 ```
 
 ### 1.2 CUDA 8 for Ubuntu14.04 x86
@@ -72,12 +76,10 @@ wget https://developer.download.nvidia.com/compute/cuda/repos/ubuntu1404/x86_64/
 sudo dpkg -i cuda-repo-ubuntu1404_8.0.61-1_amd64.deb
 sudo apt-get update
 sudo apt-get install cuda
-```
-
-### 1.3 사후 작업 
-```
 echo "export PATH=/usr/local/cuda/bin/:\$PATH; export LD_LIBRARY_PATH=/usr/local/cuda/lib64/:\$LD_LIBRARY_PATH; " >>~/.bashrc && source ~/.bashrc
 ```
+
+
 
 CUDA설치 확인 : nvcc -v
 
