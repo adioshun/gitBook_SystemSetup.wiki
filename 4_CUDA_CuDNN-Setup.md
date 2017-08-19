@@ -98,7 +98,8 @@ wget http://developer.download.nvidia.com/compute/redist/cudnn/v6.0/cudnn-8.0-li
 tar cvzpf cudnn-8.0-linux-x64-v5.1.tgz ./
 
 sudo cp -P cuda/include/*.h /usr/local/cuda/include
-sudo cp cuda/lib64/*.so* /usr/local/cuda/lib64  OR cp -P cuda/lib64/libcudnn* /usr/local/cuda/lib64
+sudo cp cuda/lib64/*.so* /usr/local/cuda/lib64  
+#OR cp -P cuda/lib64/libcudnn* /usr/local/cuda/lib64
 sudo chmod a+r /usr/local/cuda/include/cudnn.h /usr/local/cuda/lib64/libcudnn*
 sudo apt-get install libcupti-dev
 ```
@@ -114,6 +115,7 @@ sudo ln -s /usr/lib32/nvidia-375/libEGL.so.375.39 /usr/lib32/nvidia-375/libEGL.s
 ## 2.2 삭제 
 
 해당 볼더 제거 
+
 ---
 ### [참고] 드라이버 설치 
 
