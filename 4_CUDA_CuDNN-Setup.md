@@ -1,6 +1,6 @@
 # Driver & CUDA install script 
 
-|설치 후 재 부팅 |
+|참고 : 설치 후 재 부팅 |
 |-|
 
 Ubuntu 16.04 LTS or 16.10 - CUDA 8 with latest driver:
