@@ -8,11 +8,6 @@ apt-get install -y python3-pip python3-dev
 pip3 install --upgrade pip
 ```
 
-- 기타패키지:
-```bash
-pip3 install scipy matplotlib scikit-learn scikit-image keras pandas
-pip3 install moviepy
-```
 
 
 
@@ -31,8 +26,8 @@ bash Anaconda3-4.4.0-Linux-x86_64.sh
 wget https://repo.continuum.io/archive/Anaconda2-4.4.0-Linux-x86_64.sh
 bash Anaconda2-4.4.0-Linux-x86_64.sh 
 ```
-
-## 3. OpenCV
+## 3. Additional SW
+### 3.1 OpenCV
 
 - OpenCv 
 ```bash
@@ -45,13 +40,33 @@ pip install opencv_python
 
 # apt-get install libgtk2.0-0 #opencv에러시
 ```
-- Jupyter :`conda install -y ipython jupyter`
 
-- 
+
+### 3.2 Jupyter
+
+- Jupyter :`conda install -y ipython jupyter`
 
 - 기타패키지 : `conda install -y scipy matplotlib scikit-learn scikit-image keras pandas `
 
 > [주피터설정하기](https://github.com/adioshun/Blog_Jekyll/blob/master/2017-07-18_Jupyter_setup.md)
+
+### 3.2 Debugger 
+
+![](http://heather.cs.ucdavis.edu/~matloff/pudb1.png)
+
+[PuDB](http://heather.cs.ucdavis.edu/~matloff/pudb.html)
+```
+easy_install pudb
+```
+
+
+### 3.9
+
+- 기타패키지:
+```bash
+pip3 install scipy matplotlib scikit-learn scikit-image keras pandas
+pip3 install moviepy
+```
 
 
 --- 
