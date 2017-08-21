@@ -28,7 +28,9 @@ sudo vi /etc/crontab
 
 > 출처: http://chanhy63.tistory.com/11 [Notepad]
 
-## 4. Mount(gcsfuse)
+## 4. Mount
+
+### 4.1 gcsfuse
 
 installation
 ```bash
@@ -63,13 +65,53 @@ File transfer with status bar : `rsync --info=progress2 source dest`
 > [ref](https://github.com/GoogleCloudPlatform/gcsfuse/blob/master/docs/mounting.md#basic-usage)
 > [Automation](https://github.com/GoogleCloudPlatform/gcsfuse/blob/master/docs/mounting.md#mount8-and-fstab-compatibility)
 
-## 5. Mount(sshfs)
+### 4.2 sshfs
 
+```
 !echo ellene | sshfs -o nonempty adioshun@128.46.80.28:/home/adioshun/docker_share /home/hjlim99/share -o workaround=rename -o password_stdin
+```
 
+### 4.3 [Mountain Duck](https://mountainduck.io)
+
+## 5. ### X11 Forwarding
+
+Clinet Side
+```
+# ~/.ssh/config file have these lines:
+Host *
+  ForwardAgent yes
+  ForwardX11 yes
+```
+
+Server Side 
+```
+sudo apt-get install xauth
+vi /etc/ssh/sshd_config  # X11 관련 3줄 Uncomment
+service sshd restart
+
+$ echo $DISPLAY  # export DISPLAY=localhost:10.0
+ls -l ~/.Xauthority # Check user ID
+xclock # it will show clock
+```
+
+make connection
+```
+ssh -v -X -C xxx@xxx
+```
+wget -qO - https://download.sublimetext.com/sublimehq-pub.gpg | sudo apt-key add -
+
+Launch the SW(Subline)
+
+```
+wget -qO - https://download.sublimetext.com/sublimehq-pub.gpg | sudo apt-key add -
+echo "deb https://download.sublimetext.com/ apt/stable/" | sudo tee /etc/apt/sources.list.d/sublime-text.list
+sudo apt-get update
+sudo apt-get install sublime-text
+```
 
 ## 9. 작업종료시알림
+```
 python train.py; echo "Done" | mail -s "fishished" xxxx@gmail.com
 python train.py;sudo shoutdown now
-
+```
 
