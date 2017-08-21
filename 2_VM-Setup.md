@@ -84,8 +84,10 @@ Host *
 ```
 
 client Side (windows)
+```
 1. Xmanager 설치 
 2. Xssh접속시 - 설정 - Connection - SSH - Tunneling - X11 Forwarding - Xmanager로 설정 
+```
 
 Server Side 
 ```
