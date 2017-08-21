@@ -75,7 +75,7 @@ File transfer with status bar : `rsync --info=progress2 source dest`
 ```
 ```
 
-## 5. ### X11 Forwarding
+## 5. X11 Forwarding
 
 Clinet Side (linux)
 ```
