@@ -75,13 +75,17 @@ File transfer with status bar : `rsync --info=progress2 source dest`
 
 ## 5. ### X11 Forwarding
 
-Clinet Side
+Clinet Side (linux)
 ```
 # ~/.ssh/config file have these lines:
 Host *
   ForwardAgent yes
   ForwardX11 yes
 ```
+
+client Side (windows)
+1. Xmanager 설치 
+2. Xssh접속시 - 설정 - Connection - SSH - Tunneling - X11 Forwarding - Xmanager로 설정 
 
 Server Side 
 ```
@@ -98,15 +102,15 @@ make connection
 ```
 ssh -v -X -C xxx@xxx
 ```
-wget -qO - https://download.sublimetext.com/sublimehq-pub.gpg | sudo apt-key add -
+
 
 Launch the SW(Subline)
-
 ```
 wget -qO - https://download.sublimetext.com/sublimehq-pub.gpg | sudo apt-key add -
 echo "deb https://download.sublimetext.com/ apt/stable/" | sudo tee /etc/apt/sources.list.d/sublime-text.list
 sudo apt-get update
 sudo apt-get install sublime-text
+sudo ln -s /opt/sublime_text/sublime_text /usr/bin/sublime
 ```
 
 ## 9. 작업종료시알림
