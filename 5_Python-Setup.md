@@ -52,13 +52,22 @@ pip install opencv_python
 
 ### 3.2 Debugger 
 
-![](http://heather.cs.ucdavis.edu/~matloff/pudb1.png)
 
-[PuDB](http://heather.cs.ucdavis.edu/~matloff/pudb.html)
+
+#### A. [PuDB](http://heather.cs.ucdavis.edu/~matloff/pudb.html)
+![](http://heather.cs.ucdavis.edu/~matloff/pudb1.png)
 ```
 easy_install pudb
 ```
 
+#### B. [better-exceptions](https://github.com/Qix-/better-exceptions)
+
+![](https://github.com/Qix-/better-exceptions/raw/master/screenshot.png)
+
+```
+$ pip install better_exceptions
+import better_exceptions
+```
 
 ### 3.9
 
