@@ -166,6 +166,17 @@ https://gist.github.com/nacyot/8366310
 
 [좋은도커이미지만들기](https://dayone.me/1740z5r)
 
+### [docker_cli_dashboard](https://github.com/goody80/docker_cli_dashboard)
+
+![](https://raw.githubusercontent.com/goody80/docker_cli_dashboard/master/sample01.png)
+
+```
+curl -sL bit.ly/ralf_dcs -o ./dcs
+sudo chmod 755 ./dcs
+sudo mv ./dcs /usr/bin/dcs
+dcs
+```
+
 ---
 
 # Docker에서 GUI(x11) 실행하기 
@@ -216,6 +227,9 @@ xclock
 ```
 > 출처: [https://medium.com/@hengcherkeng](https://medium.com/@hengcherkeng/part-4-didi-udacity-challenge-2017-car-and-pedestrian-detection-using-lidar-and-rgb-6f6a964b94b5)
 
+
+---
+
 # Docker와 유사한 singularity 
 
 ##  install
@@ -247,3 +261,4 @@ docker run -v /var/run/docker.sock:/var/run/docker.sock -v \root:/output --privi
 ```
 - \root : 저장위치
 - adioshun/deeplearning:Full : 변환할이미지
+
