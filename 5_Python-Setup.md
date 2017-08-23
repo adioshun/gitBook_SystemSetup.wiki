@@ -69,15 +69,6 @@ $ pip install better_exceptions
 import better_exceptions
 ```
 
-### 3.9
-
-- 기타패키지:
-```bash
-pip3 install scipy matplotlib scikit-learn scikit-image keras pandas
-pip3 install moviepy
-```
-
-
 --- 
 
 ## 3. 가상공간 환경 사용하기 
