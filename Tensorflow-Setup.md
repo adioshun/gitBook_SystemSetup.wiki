@@ -19,7 +19,15 @@ conda install tensorflow-gpu
 # conda install -c conda-forge tensorflow
 ``` 
 
-## 3. 에러 처리 
+
+## 8. 설치 확인 
+```
+import tensorflow as tf
+sess = tf.Session(config=tf.ConfigProto(log_device_placement=True))
+```
+
+
+## 9. 에러 처리 
 `apt-get install -y libcupti-dev`  #에러발생 "/sbin/ldconfig.real: /usr/lib/nvidia-375/libEGL.so.1 is not a symbolic link"
 
 libcudnn.so.5: cannot open shared object file 
