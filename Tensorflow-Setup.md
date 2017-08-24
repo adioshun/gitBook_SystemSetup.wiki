@@ -23,7 +23,9 @@ conda install tensorflow-gpu
 ## 8. 설치 확인 
 ```
 import tensorflow as tf
-sess = tf.Session(config=tf.ConfigProto(log_device_placement=True))
+sess = tf.Session()
+print(tf.__version__) # version more than v1. 
+#sess = tf.Session(config=tf.ConfigProto(log_device_placement=True))
 ```
 
 
