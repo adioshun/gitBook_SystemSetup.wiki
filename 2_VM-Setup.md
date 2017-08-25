@@ -30,7 +30,7 @@ sudo vi /etc/crontab
 
 ## 4. Mount
 
-### 4.1 gcsfuse
+### 4.1 gcsfuse (Google Cloud)
 
 installation
 ```bash
@@ -74,6 +74,19 @@ File transfer with status bar : `rsync --info=progress2 source dest`
 ### 4.3 [Mountain Duck](https://mountainduck.io)
 ```
 ```
+
+### 4.4 AWS Mount 
+
+```
+lsblk
+file -s /dev/xvdb
+mkfs -t ext4 /dev/xvdb
+mkdir /mnt/aws
+mount /dev/xvdb /mnt/aws
+df -h
+```
+
+
 
 ## 5. X11 Forwarding
 
