@@ -101,7 +101,7 @@ dependencies:
 prefix: /Users/datitran/anaconda/envs/object-detection
 ```
 
-- `conda env create -f environment.yml`
+- `conda env create -f environment.yml --name python2`
 
 ### 3.2 pip 
 
