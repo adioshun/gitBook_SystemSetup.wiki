@@ -79,8 +79,8 @@ File transfer with status bar : `rsync --info=progress2 source dest`
 
 ```
 lsblk
-file -s /dev/xvdb
-mkfs -t ext4 /dev/xvdb
+file -s /dev/xvdb #최초 1회
+mkfs -t ext4 /dev/xvdb #최초 1회
 mkdir /mnt/aws
 mount /dev/xvdb /mnt/aws
 df -h
