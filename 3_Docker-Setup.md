@@ -22,7 +22,7 @@ docker 버전 확인
 
 1. Docker(CPU) 설치 
 
-2. [GPU Driver,CUDA install](https://github.com/adioshun/Blog_Jekyll/blob/master/2017-07-18-CUDA_CuDNN_Installation.md#driver--cuda-install-script)
+2. [GPU Driver,CUDA install](https://github.com/adioshun/System_Setup/wiki/4_CUDA_CuDNN-Setup)
 
 3. nvidia Docker설치
 
