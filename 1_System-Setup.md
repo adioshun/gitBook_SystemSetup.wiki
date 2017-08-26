@@ -108,7 +108,7 @@ tmux attach -t $SESSION
 
 > tmux 세션을 관리하는 경로가 /tmp,  /usr/lib/tmpfiles.d/tmp.conf 이쪽 경로일텐데, 조금 검색해보시고 /tmp/tmux-* 경로를 삭제하지 않도록 예외처리
 
-
+> Lost session : `killall -10 tmux`
 
 
 ## bashrc설정
