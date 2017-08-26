@@ -72,8 +72,10 @@ echo "export PATH=/usr/local/cuda/bin/:\$PATH; export LD_LIBRARY_PATH=/usr/local
 
 
 ```
+export PATH="$PATH:/usr/local/cuda/bin"  
 export LD_LIBRARY_PATH="$LD_LIBRARY_PATH:/usr/local/cuda/lib64"
 export CUDA_HOME=/usr/local/cuda
+source ~/.bashrc
 ```
 ### 1.2 CUDA 8 for Ubuntu14.04 x86
 
