@@ -116,7 +116,13 @@ tmux attach -t $SESSION
 alias "rcp"= 
 
 
+---
+# 추천 유틸 
 
+## 1. 디스크공간 
+```
+apt-get install ncdu
+```
 
 
 
