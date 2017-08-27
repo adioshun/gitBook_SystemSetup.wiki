@@ -113,7 +113,7 @@ docker attach Ubuntu
 Ctrl + C
 ```
 
->  컨테이너 서비스를 중지하지 않고 빠져나오기 :`Ctrl+p`, `Ctrl+q`
+>  컨테이너 서비스를 중지하지 않고 빠져나오기 : `Holding Ctrl+p,q`
 
 
 ## Stop the Container 
