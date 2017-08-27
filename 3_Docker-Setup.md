@@ -164,7 +164,7 @@ https://github.com/remotty/documents.docker.co.kr
 https://gist.github.com/nacyot/8366310
 
 
-[좋은도커이미지만들기](https://dayone.me/1740z5r)
+
 
 ### [docker_cli_dashboard](https://github.com/goody80/docker_cli_dashboard)
 
@@ -261,4 +261,21 @@ docker run -v /var/run/docker.sock:/var/run/docker.sock -v \root:/output --privi
 ```
 - \root : 저장위치
 - adioshun/deeplearning:Full : 변환할이미지
+
+---
+[좋은도커이미지만들기](https://dayone.me/1740z5r)
+
+### 1. Clean the APT Cache (And Do It Regularly)
+
+```
+sudo apt-get autoremove
+#sudo apt-get autoclean
+#sudo apt-get clean
+#du -sh /var/cache/apt/archives
+```
+
+## 2. Remove Old Kernels (If No Longer Required)
+```
+sudo apt-get autoremove --purge
+```
 
