@@ -15,7 +15,7 @@ sudo vi /etc/crontab
 ```
 ## 3.SSH접속
 
-- pt-get update;apt-get install net-tools openssh-server vim
+- apt-get update;apt-get install net-tools openssh-server vim
 - vi /etc/ssh/sshd_config변경: 
     - port number 22 -> 2222
     - PermitRootLogin yes 
