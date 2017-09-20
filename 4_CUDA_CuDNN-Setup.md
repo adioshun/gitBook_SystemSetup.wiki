@@ -129,10 +129,13 @@ sudo ln -s /usr/lib32/nvidia-375/libEGL.so.375.39 /usr/lib32/nvidia-375/libEGL.s
 ---
 ### [참고] 드라이버 설치 
 
+- GPU 정보를 확인합니다. :`$ lspci | grep -i nvidia`
+
 - nvidia graphic driver [설치](http://www.nvidia.com/Download/index.aspx?lang=en-us) 
 
 - [Nvidia Driver Instalation](https://goo.gl/kfzWfJ) 
 
+- [nouveau 해제](https://gist.github.com/haje01/f13053738853f39ce5a2#nouveau-해제): 오픈소스 드라이버입니다. 이것이 NVIDIA 드라이버의 커널 모듈과 충돌
 
 ```
 sudo add-apt-repository -y ppa:xorg-edgers/ppa -y
