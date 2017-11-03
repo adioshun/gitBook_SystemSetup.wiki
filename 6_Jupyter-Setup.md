@@ -67,6 +67,23 @@ ipython kernel install --user
 > - [Docker 이미지로 설치한 Jupyter에 커널 추가하기](http://mazdah.tistory.com/784)
 > - [Installing the IPython kernel](http://ipython.readthedocs.io/en/stable/install/kernel_install.html)
 
+
+### [jupyter-tensorboard ](https://github.com/lspvic/jupyter_tensorboard)
+
+- 주피터 노트북에서 tensorboard를 바로 킬 수 있게 해줍니다.
+
+- 설치
+```
+1. Be sure that tensorflow(-gpu)>=1.3.0 has been installed.
+2. Install the pip package: pip(3) install jupyter-tensorboard
+```
+- 실행
+```
+1. jupyter로 logdir로 이동한다.
+2. new - tensorboard
+3. 자동으로 실행되거나 run에 가면 실행시킨 tensorboard로 이동할 수 있습니다.
+```
+
 #### 2. Python 용 R 설치 \(/w conda\)
 
 ```bash
