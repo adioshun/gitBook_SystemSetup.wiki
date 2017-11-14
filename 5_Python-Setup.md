@@ -8,10 +8,16 @@ apt-get install -y python3-pip python3-dev
 pip3 install --upgrade pip
 ```
 
+- Anaconda 삭제
+```
+conda install anaconda-clean   # install the package anaconda clean
+anaconda-clean --yes           # clean all anaconda related files and directories 
+rm -rf ~/anaconda3             # removes the entire anaconda directory
 
+rm -rf ~/.anaconda_backup       # anaconda clean creates a back_up of files/dirs, remove it 
+                                # (conda list; cmd shouldn't respond after the clean up)
 
-
-
+```
 
 
 ## 2. Anaconda based Installation
