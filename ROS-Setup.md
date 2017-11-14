@@ -79,19 +79,20 @@ ROS_ROOT and ROS_PACKAGE_PATH 확인  : `printenv | grep ROS`
 ## Create a ROS Workspace
 
 ```bash 
-# SOURCING  ENVIRONMENT - for indigo version
-source /opt/ros/indigo/setup.bash
+# SOURCING  ENVIRONMENT - for kinetic version
+source /opt/ros/kinetic/setup.bash
 
 # CREATING A ROS CATKIN WORKSPACE
-mkdir -p /workspace/ros/src
-cd /workspace/ros
+mkdir -p ~/catkin_ws/src
+cd ~/catkin_ws/
 catkin_make
-Run "make -j4 -l4" in "/workspace/ros/build"
+#Run "make -j4 -l4" in "/workspace/ros/build"
 
 
 # SOURCING  CATKIN ENVIRONMENT - and automatically get it to source from now on
-echo "source /workspace/ros/devel/setup.bash" >> ~/.bashrc
-source /workspace/ros/devel/setup.bash
+echo "source devel/setup.bash" >> ~/.bashrc
+source devel/setup.bash
+echo $ROS_PACKAGE_PATH
 
 ```
 > 확인 : `echo $ROS_PACKAGE_PATH` 
