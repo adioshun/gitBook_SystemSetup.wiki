@@ -113,14 +113,25 @@ source ./devel/setup.bash
 
 # Autoware
 
-AutowareRider is an Android application, which has similar UI as Knight Rider, for operating Autoware running on ROS PC from tablet devices.  Get APK from below URLs and install them.
+Get Autoware by following steps. Then build and install it.
 
-Main
+If you get the latest autoware form github
+```shell
+$ git clone https://github.com/CPFL/Autoware.git
+$ cd Autoware/ros/src
+$ catkin_init_workspace
+$ cd ../
+$ ./catkin_make_release
+$ source devel/setup.bash
+```
 
--   AutowareRider.apk [*https://github.com/CPFL/Autoware/blob/master/ui/tablet/AutowareRider/AutowareRider.apk*](https://github.com/CPFL/Autoware/blob/master/ui/tablet/AutowareRider/AutowareRider.apk).  
-
-Path data planning apllication
--   AutowareRoute.apk [*https://github.com/CPFL/Autoware/blob/master/ui/tablet/AutowareRoute/AutowareRoute.apk*](https://github.com/CPFL/Autoware/blob/master/ui/tablet/AutowareRoute/AutowareRoute.apk).  
-
-CAN data collection application
--   CanDataSender.apk [*https://github.com/CPFL/Autoware/blob/master/vehicle/android/CanDataSender/bin/CanDataSender.apk*](https://github.com/CPFL/Autoware/blob/master/vehicle/android/CanDataSender/bin/CanDataSender.apk)
+If you use archives:
+```shell
+$ wget http://www.pdsl.jp/app/download/10394444574/Autoware-beta.zip
+$ unzip Autoware-beta.zip
+$ cd Autoware-beta/ros/src
+$ catkin_init_workspace
+$ cd ../
+$ ./catkin_make_release
+$ source devel/setup.bash
+```
