@@ -129,6 +129,8 @@ $ ./catkin_make_release
 $ source devel/setup.bash
 ```
 
+> Could NOT find GLEW -> `sudo apt-get install libglew-dev`
+
 If you use archives:
 ```shell
 $ wget http://www.pdsl.jp/app/download/10394444574/Autoware-beta.zip
