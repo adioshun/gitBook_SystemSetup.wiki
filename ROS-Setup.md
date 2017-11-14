@@ -90,8 +90,8 @@ catkin_make
 
 
 # SOURCING  CATKIN ENVIRONMENT - and automatically get it to source from now on
-echo "source devel/setup.bash" >> ~/.bashrc
-source ~/catkin_ws/devel/setup.bash
+echo "source ~/catkin_ws/devel/setup.bash" >> ~/.bashrc
+source ~/catkin_ws/devel/setup.bash; source ~/.bashrc
 echo $ROS_PACKAGE_PATH
 
 ```
