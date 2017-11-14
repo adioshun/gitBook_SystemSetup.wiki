@@ -97,6 +97,16 @@ echo $ROS_PACKAGE_PATH
 ```
 > 확인 : `echo $ROS_PACKAGE_PATH` 
 
+## 설치 확인 
+
+```
+1st terminal : roscore
+2nd terminal : rosrun turtlesim turtlesim_node
+3rd terminal : rosrun turtlesim turtle_teleop_key
+
+```
+
+
 ---
 ## velodyne Installation
 
