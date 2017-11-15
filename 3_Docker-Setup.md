@@ -76,6 +76,20 @@ docker run -i -t --name Ubuntu ubuntu /bin/bash
 sudo docker run -i -t -p 2222:2222 -p 8585:8585 --volume /home/adioshun/docker:/root --name 'Ubuntu' ubuntu /bin/bash 
 sudo nvidia-docker run -i -t -p 2222:2222 -p 8585:8585 --volume /home/adioshun/docker:/root --name 'Ubuntu' ubuntu /bin/bash 
 ```
+
+```
+docker run -it --rm \
+   --net host \
+   -p 2222:2222 \
+   -p 8585:8585 \
+   --env="DISPLAY" \
+   --name 'Ubuntu' \
+   --volume "$HOME/.Xauthority:/root/.Xauthority:rw" \
+   --volume "$HOME/docker_autoware:/sharefolder" \
+   {image_name} /bin/bash
+
+
+```
 Remove the Container `docker rm Ubuntu`
 
 > -p 호스트포트:컨테이너포트
