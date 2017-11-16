@@ -131,6 +131,8 @@ subl
 sudo ln -s /opt/sublime_text/sublime_text /usr/bin/sublime
 ```
 
+> 추천 툴 :[Xming](https://github.com/moby/moby/issues/8710)
+
 ## 9. 작업종료시알림
 ```
 python train.py; echo "Done" | mail -s "fishished" xxxx@gmail.com
