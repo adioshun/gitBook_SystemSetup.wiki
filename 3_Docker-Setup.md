@@ -216,6 +216,8 @@ docker run -it --rm \
    --volume "$HOME/.Xauthority:/root/.Xauthority:rw" \
    --volume "$HOME/docker_autoware:/sharefolder" \
    {image_name} /bin/bash
+
+docker run -it -rm --net host --env="DISPLAY" --volume "$HOME/.Xauthority:/root/.Xauthority:rw" {image_name} /bin/bash
 ```
 
 한줄 스크립트 
@@ -224,7 +226,7 @@ docker run -it --rm \
 
 
 
-> `Error: Can't open display: :0` 에러시 : `xhost +` 실행  [[참고]](https://github.com/adioshun/System_Setup/wiki/2_VM-Setup#5-x11-forwarding)
+> `Error: Can't open display: :0` 에러시 : `xhost +` 실행  [[x11_Connection]](https://github.com/adioshun/System_Setup/wiki/x11_Connection)
 
 ---
 
