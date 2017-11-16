@@ -82,8 +82,8 @@ sudo nvidia-docker run -i -t -p 2222:2222 -p 8585:8585 --volume /home/adioshun/d
 
 Remove the Container `docker rm Ubuntu`
 
-> -p 호스트포트:컨테이너포트
-> VM에서실행시 `firewall ingress/egress` 설정필요 
+> -p 호스트포트:컨테이너포트, eg. 5555:80
+> VM에서실행시 `firewall ingress/egress` 설정필요, [[AWS 포트 개방하기]](http://blog.naver.com/alice_k106/220340515017)
 
 
 ## Check the running status 
@@ -99,6 +99,7 @@ docker start Ubuntu
 ## Connect/Use the Container 
 ```
 docker attach Ubuntu
+docker exec -it [컨테이너명] su - ubuntu  #exec 로 접속 했을땐 접속을 해제 하여도 도커 컨테이너가 중지되지 않습니다.
 ```
 
 
