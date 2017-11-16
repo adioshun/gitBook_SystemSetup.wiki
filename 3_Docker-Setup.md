@@ -89,7 +89,7 @@ docker run -it --rm \
    {image_name} /bin/bash
 ```
 
-> Host PC에서 `export DISPLAY=localhost:10.0`후  `echo $DISPLAY`확인 
+> Host PC에서 `export DISPLAY=localhost:10.0`후  `echo $DISPLAY`확인 [[참고]](http://blog.naver.com/fwangg/220291767040)
 
 Remove the Container `docker rm Ubuntu`
 
