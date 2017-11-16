@@ -90,6 +90,22 @@ df -h
 
 ## 5. X11 Forwarding
 
+
+> [참고](http://blog.naver.com/fwangg/220291767040)
+> - `apt install x11-xserver-utils`
+
+
+```bash
+apt-get update
+apt-get -y install mesa-utils
+apt-get -y install x11-apps
+xclock
+```
+> 출처: [https://medium.com/@hengcherkeng](https://medium.com/@hengcherkeng/part-4-didi-udacity-challenge-2017-car-and-pedestrian-detection-using-lidar-and-rgb-6f6a964b94b5), 
+
+
+
+
 Clinet Side (linux)
 ```
 # ~/.ssh/config file have these lines:
