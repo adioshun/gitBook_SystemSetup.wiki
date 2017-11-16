@@ -77,19 +77,8 @@ sudo docker run -i -t -p 2222:2222 -p 8585:8585 --volume /home/adioshun/docker:/
 sudo nvidia-docker run -i -t -p 2222:2222 -p 8585:8585 --volume /home/adioshun/docker:/root --name 'Ubuntu' ubuntu /bin/bash 
 ```
 
-```
-docker run -it --rm \
-   --net host \
-   -p 2222:2222 \
-   -p 8585:8585 \
-   --env="DISPLAY" \
-   --name 'Ubuntu' \
-   --volume "$HOME/.Xauthority:/root/.Xauthority:rw" \
-   --volume "$HOME/docker_autoware:/sharefolder" \
-   {image_name} /bin/bash
-```
+> [x11 실행하기](https://github.com/adioshun/System_Setup/wiki/3_Docker-Setup#docker%EC%97%90%EC%84%9C-guix11-%EC%8B%A4%ED%96%89%ED%95%98%EA%B8%B0)
 
-> Host PC에서 `export DISPLAY=localhost:10.0`후  `echo $DISPLAY`확인 [[참고]](http://blog.naver.com/fwangg/220291767040)
 
 Remove the Container `docker rm Ubuntu`
 
@@ -216,12 +205,26 @@ printf '\nclosing script now !!!\n'
 exit
 
 ```
+
+```
+docker run -it --rm \
+   --net host \
+   -p 2222:2222 \
+   -p 8585:8585 \
+   --env="DISPLAY" \
+   --name 'Ubuntu' \
+   --volume "$HOME/.Xauthority:/root/.Xauthority:rw" \
+   --volume "$HOME/docker_autoware:/sharefolder" \
+   {image_name} /bin/bash
+```
+
 한줄 스크립트 
 `nvidia-docker run -it -e NO_AT_BRIDGE=1 -e QT_X11_NO_MITSHM=1 -e DISPLAY=:0 -v /tmp/.X11-unix:/tmp/.X11-unix -v /tmp/.docker.xauth:/tmp/.docker.xauth -e XAUTHORITY=/tmp/.docker.xauth 4621d4fe2959 /bin/bash`
 
 
 
-> `Error: Can't open display: :0` 에러시 : `xhost +` 실행
+
+> `Error: Can't open display: :0` 에러시 : `xhost +` 실행  [[참고]](http://blog.naver.com/fwangg/220291767040)
 > - `apt install x11-xserver-utils`
 
 
