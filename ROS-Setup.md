@@ -162,6 +162,7 @@ $ source devel/setup.bash
 ### 1.2 Docker 설치 
 
 ```
+docker pull kunfengchen/u14-indigo-autoware 
 docker pull nownicked/autoware-x11running7
 ```
 
