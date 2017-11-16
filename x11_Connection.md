@@ -1,5 +1,7 @@
 ## 5. X11 Forwarding
 
+> [Docker x11접속](https://github.com/adioshun/System_Setup/wiki/3_Docker-Setup#docker%EC%97%90%EC%84%9C-guix11-%EC%8B%A4%ED%96%89%ED%95%98%EA%B8%B0)
+
 
 > [참고](http://blog.naver.com/fwangg/220291767040)
 > - `apt install x11-xserver-utils`
