@@ -224,18 +224,7 @@ docker run -it --rm \
 
 
 
-> `Error: Can't open display: :0` 에러시 : `xhost +` 실행  [[참고]](http://blog.naver.com/fwangg/220291767040)
-> - `apt install x11-xserver-utils`
-
-
-```bash
-apt-get update
-apt-get -y install mesa-utils
-apt-get -y install x11-apps
-xclock
-```
-> 출처: [https://medium.com/@hengcherkeng](https://medium.com/@hengcherkeng/part-4-didi-udacity-challenge-2017-car-and-pedestrian-detection-using-lidar-and-rgb-6f6a964b94b5)
-
+> `Error: Can't open display: :0` 에러시 : `xhost +` 실행  [[참고]](https://github.com/adioshun/System_Setup/wiki/2_VM-Setup#5-x11-forwarding)
 
 ---
 
