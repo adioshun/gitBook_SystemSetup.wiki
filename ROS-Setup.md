@@ -103,7 +103,14 @@ echo $ROS_PACKAGE_PATH
 1st terminal : roscore
 2nd terminal : rosrun turtlesim turtlesim_node
 3rd terminal : rosrun turtlesim turtle_teleop_key
+4th terminal : rosrun rqt_graph rqt_graph
+```
 
+## 권장 개발 에디터 (qtcreator)
+
+```
+sudo apt-get install qtcreator 
+qtcreator
 ```
 
 
