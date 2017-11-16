@@ -87,9 +87,10 @@ docker run -it --rm \
    --volume "$HOME/.Xauthority:/root/.Xauthority:rw" \
    --volume "$HOME/docker_autoware:/sharefolder" \
    {image_name} /bin/bash
-
-
 ```
+
+> Host PC에서 `export DISPLAY=localhost:10.0`후  `echo $DISPLAY`확인 
+
 Remove the Container `docker rm Ubuntu`
 
 > -p 호스트포트:컨테이너포트
