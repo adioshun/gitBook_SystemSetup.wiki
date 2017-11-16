@@ -96,6 +96,16 @@ Clinet Side (linux)
 Host *
   ForwardAgent yes
   ForwardX11 yes
+
+xhost +
+
+echo "$DISPLAY"
+localhost:11.0
+# xauth list | grep 11
+
+
+ssh -AY user@host xterm
+#ssh -AX user@host xterm
 ```
 
 client Side (windows)
