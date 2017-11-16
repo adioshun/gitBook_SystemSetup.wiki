@@ -94,19 +94,8 @@ docker run -it --rm \
 Remove the Container `docker rm Ubuntu`
 
 > -p 호스트포트:컨테이너포트
-> VM에서실행시firewall ingress/egress 설정필요 
+> VM에서실행시 `firewall ingress/egress` 설정필요 
 
-[ssh접속](https://github.com/adioshun/Blog_Jekyll/blob/master/2017-08-09-VM-Setup.md#3ssh접속)
-
-x11?? (docker_run.sh)
-```
-docker run -it --rm \
-   --net host \
-   --env="DISPLAY" \
-   --volume "$HOME/.Xauthority:/root/.Xauthority:rw" \
-   --volume "$HOME/sharefolder:/sharefolder" \
-   kunfengchen/u14-indigo-autoware /bin/bash
-```
 
 ## Check the running status 
 ```
