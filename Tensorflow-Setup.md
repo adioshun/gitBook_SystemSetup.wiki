@@ -5,10 +5,10 @@
 ## 1. pip 이용 설치
 
 ```bash
-export TF_BINARY_URL=https://storage.googleapis.com/tensorflow/linux/cpu/tensorflow-0.12.1-cp34-cp34m-linux_x86_64.whl
-pip install --ignore-installed --upgrade $TF_BINARY_URL
-
-# install tensorflow-gpu
+$ pip install tensorflow      # Python 2.7; CPU support (no GPU support)
+$ pip3 install tensorflow     # Python 3.n; CPU support (no GPU support)
+$ pip install tensorflow-gpu  # Python 2.7;  GPU support
+$ pip3 install tensorflow-gpu # Python 3.n; GPU support 
 ``` 
 ## 2. Conda 이용 설치
 
