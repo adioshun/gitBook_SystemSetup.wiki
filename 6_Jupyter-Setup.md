@@ -1,3 +1,12 @@
+### 설치 
+
+- pip 이용 설치 
+ - `pip install jupyter` / `pip3 install jupyter`
+
+
+- conda이용 설치 
+ - `conda install -y ipython jupyter`
+
 ### Jupyter Configuration
 
 ```bash
