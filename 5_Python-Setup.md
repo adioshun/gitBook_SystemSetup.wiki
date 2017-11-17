@@ -1,26 +1,26 @@
 # Python Setup
 
-## 1. Pip based Installation
+## 1. Pip 설치
 
-- pip 설치및업그레이드
+- apt 이용 설치 
 ```bash
 apt-get install -y python3-pip python3-dev
 pip3 install --upgrade pip
 ```
 
-- Anaconda 삭제
+- 스크립트 이용 설치 
 ```
-conda install anaconda-clean   # install the package anaconda clean
-anaconda-clean --yes           # clean all anaconda related files and directories 
-rm -rf ~/anaconda3             # removes the entire anaconda directory
+wget https://bootstrap.pypa.io/get-pip.py
+python get-pip.py
 
-rm -rf ~/.anaconda_backup       # anaconda clean creates a back_up of files/dirs, remove it 
-                                # (conda list; cmd shouldn't respond after the clean up)
-
+# Upgrade
+pip install -U pip
 ```
 
 
-## 2. Anaconda based Installation
+
+
+## 2. Anaconda 이용 설치 
 
 - Anaconda설치
 ```bash
@@ -47,12 +47,19 @@ pip install opencv_python
 # apt-get install libgtk2.0-0 #opencv에러시
 ```
 
+- Anaconda 삭제
+```
+conda install anaconda-clean   # install the package anaconda clean
+anaconda-clean --yes           # clean all anaconda related files and directories 
+rm -rf ~/anaconda3             # removes the entire anaconda directory
 
-### 3.2 Jupyter
+rm -rf ~/.anaconda_backup       # anaconda clean creates a back_up of files/dirs, remove it 
+                                # (conda list; cmd shouldn't respond after the clean up)
 
-- Jupyter :`conda install -y ipython jupyter`
+```
 
-- 기타패키지 : `conda install -y scipy matplotlib scikit-learn scikit-image keras pandas `
+
+
 
 > [주피터설정하기](https://github.com/adioshun/Blog_Jekyll/blob/master/2017-07-18_Jupyter_setup.md)
 
