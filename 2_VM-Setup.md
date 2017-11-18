@@ -104,6 +104,7 @@ umount /mnt/s3-drive
 - 설치 
 ```
 apt-get install sshfs
+sshfs {원격주소:원격폴더} {로컬 폴더}
 sshfs root@211.112.123.123:/home/backup /mybackup -o allow_other #root 이외의 사용자도 접근할 수 있게 할지 선택.
 
 
