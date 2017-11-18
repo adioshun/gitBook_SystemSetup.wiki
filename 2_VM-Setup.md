@@ -101,7 +101,7 @@ umount /mnt/s3-drive
 
 ### 4.3 sshfs
 
-- 설치 
+- 설치 및 접속 
 ```
 apt-get install sshfs
 sshfs {원격주소:원격폴더} {로컬 폴더}
@@ -111,12 +111,8 @@ sshfs root@211.112.123.123:/home/backup /mybackup -o allow_other #root 이외의
 !echo ellene | sshfs -o nonempty adioshun@128.46.80.28:/home/adioshun/docker_share /home/hjlim99/share -o workaround=rename -o password_stdin
 ```
 
-- Docker에서 접속시 :
+- Docker에서 접속시 `docker run -it --cap-add SYS_ADMIN --cap-add MKNOD --device=/dev/fuse --security-opt apparmor:unconfined` 
 
-```
-docker run -ti --cap-add SYS_ADMIN --device /dev/fuse /bin/bash
-sshfs peter@172.17.42.1:/home/peter /mnt
-```
 
 ### 4.4 [Mountain Duck](https://mountainduck.io)
 
