@@ -114,7 +114,7 @@ sshfs root@211.112.123.123:/home/backup /mybackup -o allow_other #root 이외의
 - Docker에서 접속시 :
 
 ```
-docker run -ti --cap-add SYS_ADMIN --device /dev/fuse peter/dev:sshfs /bin/bash
+docker run -ti --cap-add SYS_ADMIN --device /dev/fuse /bin/bash
 sshfs peter@172.17.42.1:/home/peter /mnt
 ```
 
