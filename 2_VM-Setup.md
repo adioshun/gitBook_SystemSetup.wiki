@@ -101,7 +101,12 @@ umount /mnt/s3-drive
 
 ### 4.3 sshfs
 
+- 설치 
 ```
+apt-get install sshfs
+sshfs root@211.112.123.123:/home/backup /mybackup -o allow_other #root 이외의 사용자도 접근할 수 있게 할지 선택.
+
+
 !echo ellene | sshfs -o nonempty adioshun@128.46.80.28:/home/adioshun/docker_share /home/hjlim99/share -o workaround=rename -o password_stdin
 ```
 
