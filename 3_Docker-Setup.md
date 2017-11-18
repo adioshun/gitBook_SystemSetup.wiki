@@ -218,7 +218,7 @@ docker run -it --rm \
    --volume "$HOME/docker_autoware:/sharefolder" \
    {image_name} /bin/bash
 
-docker run -it -rm --net host --env="DISPLAY" --volume "$HOME/.Xauthority:/root/.Xauthority:rw" {image_name} /bin/bash
+docker run -it --net host --env="DISPLAY" -p 2222:2222 -p 8585:8585 --volume /home/adioshun/docker:/root --name 'Ubuntu' --volume "$HOME/.Xauthority:/root/.Xauthority:rw" {image_name} /bin/bash
 ```
 
 한줄 스크립트 
