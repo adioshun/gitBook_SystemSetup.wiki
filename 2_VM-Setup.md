@@ -65,18 +65,11 @@ File transfer with status bar : `rsync --info=progress2 source dest`
 > [ref](https://github.com/GoogleCloudPlatform/gcsfuse/blob/master/docs/mounting.md#basic-usage)
 > [Automation](https://github.com/GoogleCloudPlatform/gcsfuse/blob/master/docs/mounting.md#mount8-and-fstab-compatibility)
 
-### 4.2 sshfs
 
-```
-!echo ellene | sshfs -o nonempty adioshun@128.46.80.28:/home/adioshun/docker_share /home/hjlim99/share -o workaround=rename -o password_stdin
-```
-
-### 4.3 [Mountain Duck](https://mountainduck.io)
-```
-```
 
 ### 4.4 AWS Mount 
 
+#### A. 볼륨 마운트 
 ```
 lsblk
 file -s /dev/xvdb #최초 1회
@@ -86,6 +79,33 @@ mount /dev/xvdb /mnt/aws
 df -h
 ```
 
+#### B. S3 마운트 
+
+- 속도 초당 1M
+
+- 사전 준비 : aws `IAM`서비스 - Users - adduser - Access type : Programmatic access - Attach existing policies directly : AmazonS3FullAccess - Access key ID:Secret access key 복사 
+
+```
+sudo apt-get install s3fs 
+echo ACCESS_KEY:SECRET_KEY > ~/.passwd-s3fs
+chmod 600 ~/.passwd-s3fs
+mkdir /mnt/s3-drive
+s3fs <bucketname> /mnt/s3-drive -ouse_cache=/tmp
+
+# Check 
+df -Th /mnt/s3-drive
+
+# unmount
+umount /mnt/s3-drive
+```
+
+### 4.3 sshfs
+
+```
+!echo ellene | sshfs -o nonempty adioshun@128.46.80.28:/home/adioshun/docker_share /home/hjlim99/share -o workaround=rename -o password_stdin
+```
+
+### 4.4 [Mountain Duck](https://mountainduck.io)
 
 
 
