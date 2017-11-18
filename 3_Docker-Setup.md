@@ -217,12 +217,18 @@ docker run -it --rm \
    --volume "$HOME/.Xauthority:/root/.Xauthority:rw" \
    --volume "$HOME/docker_autoware:/sharefolder" \
    {image_name} /bin/bash
+```
+- 명령어로 실행 
+
+```
+# 실행전 
+xhost +
+
 
 docker run -it --net host --env="DISPLAY" -p 2222:2222 -p 8585:8585 --volume /home/adioshun/docker:/root --name 'Ubuntu' --volume "$HOME/.Xauthority:/root/.Xauthority:rw" {image_name} /bin/bash
-```
 
-한줄 스크립트 
-`nvidia-docker run -it -e NO_AT_BRIDGE=1 -e QT_X11_NO_MITSHM=1 -e DISPLAY=:0 -v /tmp/.X11-unix:/tmp/.X11-unix -v /tmp/.docker.xauth:/tmp/.docker.xauth -e XAUTHORITY=/tmp/.docker.xauth 4621d4fe2959 /bin/bash`
+nvidia-docker run -it --privileged -v /tmp/.X11-unix:/tmp/.X11-unix -e DISPLAY <image>
+```
 
 
 
