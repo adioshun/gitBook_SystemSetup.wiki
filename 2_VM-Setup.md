@@ -111,6 +111,13 @@ sshfs root@211.112.123.123:/home/backup /mybackup -o allow_other #root 이외의
 !echo ellene | sshfs -o nonempty adioshun@128.46.80.28:/home/adioshun/docker_share /home/hjlim99/share -o workaround=rename -o password_stdin
 ```
 
+- Docker에서 접속시 :
+
+```
+docker run -ti --cap-add SYS_ADMIN --device /dev/fuse peter/dev:sshfs /bin/bash
+sshfs peter@172.17.42.1:/home/peter /mnt
+```
+
 ### 4.4 [Mountain Duck](https://mountainduck.io)
 
 
