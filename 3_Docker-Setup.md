@@ -62,13 +62,15 @@ Remove the Image `docker rmi ubuntu:latest`
 ```
 docker build --tag gingertea/centos-nginx:0.1 .
 ```
-> docker build <옵션><Dockerfile 경로> : `docker build -t kunfengchen/u14-indigo-autoware`
+> docker build <옵션><Dockerfile 경로> : `docker build -t kunfengchen/u14-indigo-autoware` . #-t tag옵션
 
 
 ## List the DL images  
 ```
 docker images
 ```
+
+> 도커 이름 변경 : `docker remane {원래이름} {변경 이름}`
 
 ## Create Container 
 ```
@@ -79,10 +81,6 @@ sudo nvidia-docker run -i -t -p 2222:2222 -p 8585:8585 --volume /home/adioshun/d
 
 > [x11 실행하기](https://github.com/adioshun/System_Setup/wiki/3_Docker-Setup#docker%EC%97%90%EC%84%9C-guix11-%EC%8B%A4%ED%96%89%ED%95%98%EA%B8%B0)
 
-
-Remove the Container `docker rm Ubuntu`
-
-> -p 호스트포트:컨테이너포트, eg. 5555:80
 > VM에서실행시 `firewall ingress/egress` 설정필요, [[AWS 포트 개방하기]](http://blog.naver.com/alice_k106/220340515017)
 
 
@@ -105,17 +103,25 @@ docker exec -it [컨테이너명] su - ubuntu  #exec 로 접속 했을땐 접속
 
 
 ## Exit the container
-```
-Ctrl + C
-```
 
->  컨테이너 서비스를 중지하지 않고 빠져나오기 : `Holding Ctrl+p,q`
+- 컨테이너 서비스를 중지하고 빠져나오기 `Ctrl + C`
+- 컨테이너 서비스를 중지하지 않고 빠져나오기 : `Holding Ctrl+p,q`
 
 
 ## Stop the Container 
 ```
 docker stop Ubuntu
 ```
+
+## 컨테이너 삭제 
+
+- Remove the Container `docker rm Ubuntu`
+
+- 중지된 모든 컨테이너 삭제 : `docker container prune`
+
+- 모든 컨테이너 삭제 : `docker rm $(docker ps -a -q)` # -q 컨테이너 ID만 출력 
+
+
 
 ## Copy file from Docker image
 ```
