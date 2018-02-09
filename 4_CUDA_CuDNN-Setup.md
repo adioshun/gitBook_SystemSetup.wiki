@@ -38,7 +38,7 @@ fi
 
 ### 1.0 사전 작업 
 
-> NVIDIA 드라이버 설치 확인 : `cat /proc/driver/nvidia/version` , `nvcc --version`
+> NVIDIA 드라이버 설치 확인 : `cat /proc/driver/nvidia/version` , `nvcc --version`, 미 설치시 하단 설명 참고
 
 ```
 sudo apt-get update
