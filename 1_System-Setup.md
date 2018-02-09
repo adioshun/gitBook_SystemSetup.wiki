@@ -114,10 +114,7 @@ tmux attach -t $SESSION
 
 > Lost session : `killall -10 tmux`
 
-
-## bashrc설정
-
-alias "rcp"= 
+- tmux확장 : [xpanes](https://github.com/greymd/tmux-xpanes), 여러 명령어 동시 수행, xpanes -c "ping {}" 192.168.0.{1..9}
 
 
 ---
