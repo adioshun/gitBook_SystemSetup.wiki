@@ -1,21 +1,15 @@
 ## 5. X11 Forwarding
 
-> [Docker x11접속](https://github.com/adioshun/System_Setup/wiki/3_Docker-Setup#docker%EC%97%90%EC%84%9C-guix11-%EC%8B%A4%ED%96%89%ED%95%98%EA%B8%B0)
-
-> [ROS Wiki: Dokcer Tutorial/GUI](http://wiki.ros.org/docker/Tutorials/GUI)
-
-
-> [참고](http://blog.naver.com/fwangg/220291767040)
-> - `apt install x11-xserver-utils`
-
+> Docker에서 x11접속은 [여기](https://github.com/adioshun/System_Setup/wiki/3_Docker-Setup#docker%EC%97%90%EC%84%9C-guix11-%EC%8B%A4%ED%96%89%ED%95%98%EA%B8%B0)랑 [여기ROS Wiki: Dokcer Tutorial/GUI](http://wiki.ros.org/docker/Tutorials/GUI)참고
 
 ```bash
 apt-get update
+apt install x11-xserver-utils
 apt-get -y install mesa-utils
 apt-get -y install x11-apps
 xclock
 ```
-> 출처: [https://medium.com/@hengcherkeng](https://medium.com/@hengcherkeng/part-4-didi-udacity-challenge-2017-car-and-pedestrian-detection-using-lidar-and-rgb-6f6a964b94b5), 
+> 출처: [https://medium.com/@hengcherkeng](https://medium.com/@hengcherkeng/part-4-didi-udacity-challenge-2017-car-and-pedestrian-detection-using-lidar-and-rgb-6f6a964b94b5), [참고](http://blog.naver.com/fwangg/220291767040)
 
 
 
