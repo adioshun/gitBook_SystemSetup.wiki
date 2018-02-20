@@ -20,3 +20,8 @@ dpkg -i PCL-1.8.0-Linux.deb
 
 > 출처 : [POINT CLOUD LIBRARY ON UBUNTU 16.04 LTS](https://larrylisky.com/2016/11/03/point-cloud-library-on-ubuntu-16-04-lts/)
 
+## conda 설치 
+
+```
+conda install -c https://conda.anaconda.org/ccordoba12 python-pcl
+```
