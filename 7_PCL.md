@@ -27,9 +27,6 @@ apt-get install libpcl-dev
 apt-get install python-pcl
 ```
 
-
-
-
 ## conda 설치 
 
 ```
@@ -38,6 +35,21 @@ conda install -c https://conda.anaconda.org/ccordoba12 python-pcl
 ## strawlab/python-pcl 설치 
 PCL 1.7.2 and Ubuntu16.04 (use Debian package)
 
+### 방법 1
+
+```
+- apt-get install build-essential
+
+- pip3 install cython
+
+- git clone https://github.com/strawlab/python-pcl.git
+
+- cd python-pcl
+- python3 setup.py build
+- python3 setup.py install
+```
+
+### 방법 2 
 ```
 sudo apt-get update -y
 sudo apt-get install build-essential devscripts
