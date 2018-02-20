@@ -7,6 +7,11 @@ add-apt-repository ppa:v-launchpad-jochen-sprickerhof-de/pcl
 apt-get update
 apt-get install libpcl-all
 ```
+- OR
+```
+apt-get install libpcl-dev
+apt-get install python-pcl
+```
 
 > [에러] add-apt-repository command not found
 > - `apt-get install software-properties-common python-software-properties`
