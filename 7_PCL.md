@@ -1,7 +1,5 @@
 # PCL 설치 
 
-- [Python bindings for the Point Cloud Library](http://pointclouds.org/news/tags/python)
-
 ## apt 설치 (접속에러)
 - [공식 설치 가이드](http://pointclouds.org/downloads/linux.html) : 동작 안함
 ```
@@ -21,6 +19,8 @@ dpkg -i PCL-1.8.0-Linux.deb
 > 출처 : [POINT CLOUD LIBRARY ON UBUNTU 16.04 LTS](https://larrylisky.com/2016/11/03/point-cloud-library-on-ubuntu-16-04-lts/)
 
 # Python PCL 설치 
+- [Python bindings for the Point Cloud Library](http://pointclouds.org/news/tags/python)
+
 ## apt 설치 
 ```
 apt-get install libpcl-dev
