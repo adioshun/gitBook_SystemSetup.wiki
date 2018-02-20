@@ -76,6 +76,12 @@ conda install notebook ipykernel
 ipython kernel install --user
 ```
 
+또는 
+```
+python2 -m pip install ipykernel
+python2 -m ipykernel install --user
+```
+
 > - [Docker 이미지로 설치한 Jupyter에 커널 추가하기](http://mazdah.tistory.com/784)
 > - [Installing the IPython kernel](http://ipython.readthedocs.io/en/stable/install/kernel_install.html)
 
