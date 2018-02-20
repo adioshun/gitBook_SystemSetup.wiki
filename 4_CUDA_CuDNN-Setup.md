@@ -38,7 +38,7 @@ fi
 
 ### 1.0 사전 작업 
 
-> NVIDIA 드라이버 설치 확인 : `cat /proc/driver/nvidia/version` , `nvcc --version`, 미 설치시 하단 설명 참고
+> NVIDIA 드라이버 설치 확인 : `cat /proc/driver/nvidia/version`  미 설치시 하단 설명 참고
 
 ```
 sudo apt-get update
@@ -88,6 +88,9 @@ sudo apt-get update
 sudo apt-get install cuda
 echo "export PATH=/usr/local/cuda/bin/:\$PATH; export LD_LIBRARY_PATH=/usr/local/cuda/lib64/:\$LD_LIBRARY_PATH; " >>~/.bashrc && source ~/.bashrc
 ```
+
+### 1.3 cuda 설치 확인
+ `nvcc --version`
 
 ### 1.4 삭제 
 
