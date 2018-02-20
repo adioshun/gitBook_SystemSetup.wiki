@@ -34,7 +34,6 @@ conda install -c https://conda.anaconda.org/ccordoba12 python-pcl
 ```
 ## python-pcl 설치 (성공)
 
-### 방법 1
 ```
 apt-get install build-essential
 pip install cython==0.25.2
@@ -49,27 +48,6 @@ python setup.py install
 ```
 > 참고 : [python-pcl, python 3, ubuntu 14.04](http://adamsteer.blogspot.kr/2016/01/python-pcl-python-3-ubuntu-1404.html)
 
-
-### 방법 2 
-- PCL 1.7.2 and Ubuntu16.04 (use Debian package)
-- 컴파일 시간 오래 걸림 
-
-```
-sudo apt-get update -y
-sudo apt-get install build-essential devscripts
-dget -u https://launchpad.net/ubuntu/+archive/primary/+files/pcl_1.7.2-14ubuntu1.16.04.1.dsc
-cd pcl-1.7.2
-sudo dpkg-buildpackage -r -uc -b
-sudo dpkg -i pcl_*.deb
-```
-
-* current add ppa
-  (sudo add-apt-repository -remove ppa:v-launchpad-jochen-sprickerhof-de/pcl -y)
-
-Reference `here <https://launchpad.net/ubuntu/xenial/+package/pcl-tools>`_.
-
-
-> 출처 : [Python bindings to the pointcloud library (pcl)](https://github.com/strawlab/python-pcl)
 
 # 시각화 툴 
 
