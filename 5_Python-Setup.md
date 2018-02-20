@@ -163,6 +163,15 @@ Pillow>=2.3.0
 - 설치 : `snap install pycharm-community --classic`
 - 제거 : `snap remove pycharm-community pycharm-professional`
 
+OR
+
+```
+add-apt-repository ppa:mystic-mirage/pycharm
+apt-get update
+apt-get install pycharm-community
+# apt-get install pycharm
+```
+
 ### 5.1 Run line-by-line 
 
 - `Execute Selection in console`
