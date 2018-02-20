@@ -160,6 +160,8 @@ Pillow>=2.3.0
 
 ## 5. Pycharm
 
+- 설치 : `snap install pycharm-community --classic`
+
 ### 5.1 Run line-by-line 
 
 - `Execute Selection in console`
@@ -175,12 +177,4 @@ Pillow>=2.3.0
 - PATH설정 : `sys.path.append('/workspace/mv3d/src')`
 
 
---- 
 
-# 사내망 pip설치시 에러 (인증서 에러)
-
-- 문제 확인 : `pip -vvv install {scrapy}`
-- 접속 URL 확인 : `Could not fetch URL https://pypi.python.org/simple/glances/: connection error: [X509] PEM lib (_ssl.c:2831) - skipping`
-- 해결 : pip install --upgrade --trusted-host {pypi.python.org} {scrapy}
-
-> wget 인증서 에러시 : `echo "check_certificate = off" >> ~/.wgetrc`
