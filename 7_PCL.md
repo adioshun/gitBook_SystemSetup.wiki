@@ -1,6 +1,7 @@
 # 설치 
 
 ## apt 설치 (접속에러)
+- [공식 설치 가이드](http://pointclouds.org/downloads/linux.html) : 동작 안함
 ```
 add-apt-repository ppa:v-launchpad-jochen-sprickerhof-de/pcl
 apt-get update
