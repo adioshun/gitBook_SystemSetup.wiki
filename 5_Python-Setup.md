@@ -161,6 +161,7 @@ Pillow>=2.3.0
 ## 5. Pycharm
 
 - 설치 : `snap install pycharm-community --classic`
+- 제거 : `snap remove pycharm-community pycharm-professional`
 
 ### 5.1 Run line-by-line 
 
