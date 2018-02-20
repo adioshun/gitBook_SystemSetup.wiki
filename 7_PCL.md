@@ -21,22 +21,20 @@ dpkg -i PCL-1.8.0-Linux.deb
 # Python PCL 설치 
 - [Python bindings for the Point Cloud Library](http://pointclouds.org/news/tags/python)
 
-## apt 설치 
+## apt 설치 (실패)
 ```
 apt-get install libpcl-dev
 apt-get install python-pcl
 ```
 
-## conda 설치 
+## conda 설치 (성공, ROS충돌 위험)
 
 ```
 conda install -c https://conda.anaconda.org/ccordoba12 python-pcl
 ```
-## strawlab/python-pcl 설치 
-PCL 1.7.2 and Ubuntu16.04 (use Debian package)
+## python-pcl 설치 (성공)
 
 ### 방법 1
-
 ```
 apt-get install build-essential
 pip install cython==0.25.2
@@ -53,6 +51,9 @@ python setup.py install
 
 
 ### 방법 2 
+- PCL 1.7.2 and Ubuntu16.04 (use Debian package)
+- 컴파일 시간 오래 걸림 
+
 ```
 sudo apt-get update -y
 sudo apt-get install build-essential devscripts
