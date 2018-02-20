@@ -38,18 +38,19 @@ PCL 1.7.2 and Ubuntu16.04 (use Debian package)
 ### 방법 1
 
 ```
-- apt-get install build-essential
+apt-get install build-essential
+pip install cython==0.25.2
+pip install numpy
+git clone https://github.com/strawlab/python-pcl.git
+cd python-pcl
+python setup.py build_ext -i
+python setup.py install
 
-- pip3 install cython==0.25.2
-
-- pip install numpy
-
-- git clone https://github.com/strawlab/python-pcl.git
-
-- cd python-pcl
-- python3 setup.py build
-- python3 setup.py install
+# python3 setup.py build
+# python3 setup.py install
 ```
+> 참고 : [python-pcl, python 3, ubuntu 14.04](http://adamsteer.blogspot.kr/2016/01/python-pcl-python-3-ubuntu-1404.html)
+
 
 ### 방법 2 
 ```
