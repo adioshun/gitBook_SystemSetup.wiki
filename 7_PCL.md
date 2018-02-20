@@ -56,3 +56,5 @@ Reference `here <https://launchpad.net/ubuntu/xenial/+package/pcl-tools>`_.
 > 출처 : [Python bindings to the pointcloud library (pcl)](https://github.com/strawlab/python-pcl)
 
 # 시각화 툴 
+
+https://www.youtube.com/watch?v=s2IvpYvB7Ew
