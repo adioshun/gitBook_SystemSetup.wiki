@@ -40,7 +40,9 @@ PCL 1.7.2 and Ubuntu16.04 (use Debian package)
 ```
 - apt-get install build-essential
 
-- pip3 install cython
+- pip3 install cython==0.25.2
+
+- pip install numpy
 
 - git clone https://github.com/strawlab/python-pcl.git
 
