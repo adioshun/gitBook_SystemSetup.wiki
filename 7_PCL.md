@@ -84,4 +84,13 @@ indices, model = seg.segment()
 
 # 시각화 툴 
 
-https://www.youtube.com/watch?v=s2IvpYvB7Ew
+## PCD 시각화 (Jupyter + Potree)
+- [point cloud visualization with jupyter/pcl-python/and potree](https://www.youtube.com/watch?v=s2IvpYvB7Ew) : Youtube
+- 참고 : [The PCD (Point Cloud Data) file format](http://pointclouds.org/documentation/tutorials/pcd_file_format.php)
+
+## pcap 시각화 (veloview)
+- [GUI 툴 다운로드](https://www.paraview.org/veloview/#vvusers): Windows, Mac, Linux
+
+## Rosbag 시각화 (Rviz)
+
+- [Didi challenge 코드 활용](https://github.com/jokla/didi_challenge_ros)
