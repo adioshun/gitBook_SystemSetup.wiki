@@ -20,11 +20,19 @@ dpkg -i PCL-1.8.0-Linux.deb
 
 # Python PCL 설치 
 - [Python bindings for the Point Cloud Library](http://pointclouds.org/news/tags/python)
+- 요구 사항 : `Python 2.7.6, 3.4.0, 3.5.2`, `pcl 1.7.0`, `Cython`
 
-## apt 설치 (실패)
+## apt 설치 #1 (실패)
 ```
 apt-get install libpcl-dev
 apt-get install python-pcl
+```
+
+## apt 설치 #2
+```
+sudo add-apt-repository ppa:v-launchpad-jochen-sprickerhof-de/pcl
+sudo apt-get update
+sudo apt-get install libpcl-all
 ```
 
 ## conda 설치 (성공, ROS충돌 위험)
@@ -32,7 +40,7 @@ apt-get install python-pcl
 ```
 conda install -c https://conda.anaconda.org/ccordoba12 python-pcl
 ```
-## python-pcl 설치 (성공)
+## python-pcl 설치 #1 (성공)
 
 ```
 apt-get install build-essential
@@ -47,6 +55,31 @@ python setup.py install
 # python3 setup.py install
 ```
 > 참고 : [python-pcl, python 3, ubuntu 14.04](http://adamsteer.blogspot.kr/2016/01/python-pcl-python-3-ubuntu-1404.html)
+
+## python-pcl 설치 #2
+
+```
+git clone https://github.com/strawlab/python-pcl.git
+cd python-pcl
+sudo python setup.py clean
+sudo make clean
+sudo make all
+sudo python setup.py install
+```
+
+## 2. 활용
+
+예제
+
+```python
+import pcl
+import numpy as np
+p = pcl.PointCloud(np.array([[1, 2, 3], [3, 4, 5]], dtype=np.float32))
+seg = p.make_segmenter()
+seg.set_model_type(pcl.SACMODEL_PLANE)
+seg.set_method_type(pcl.SAC_RANSAC)
+indices, model = seg.segment()
+```
 
 
 # 시각화 툴 
