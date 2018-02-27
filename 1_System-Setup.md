@@ -117,8 +117,20 @@ tmux attach -t $SESSION
 - tmux확장 : [xpanes](https://github.com/greymd/tmux-xpanes), 여러 명령어 동시 수행, xpanes -c "ping {}" 192.168.0.{1..9}
 
 
+## github 키 등록 
+
+```
+    1  ssh-keygen -t rsa -b 4096 -C "hunjung.lim@samsung.com"
+    2  eval $(ssh-agent -s)
+    3  ssh-add ~/.ssh/id_rsa
+    4  clip < ~/.ssh/id_rsa.pub  ## 복사된 내용을 킷허브 설정 페이지에서 키 추가 
+
+```
+
 ---
 # 추천 유틸 
+
+
 
 ## 1. 디스크공간 
 ```
