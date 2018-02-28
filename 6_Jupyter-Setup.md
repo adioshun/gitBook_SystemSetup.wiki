@@ -60,6 +60,8 @@ jupyter contrib nbextension install --user
 
 ### Jupyter 다중커널설정
 
+> [conda install nb_conda](https://blog.naver.com/ryu_0108/221198673685)
+
 ```
 jupyter kernelspec list
 source activate py2torch
