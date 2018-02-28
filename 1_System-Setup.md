@@ -127,6 +127,22 @@ tmux attach -t $SESSION
 
 ```
 
+## git 폴더 연동 
+```
+#로컬 폴더로 이동 
+$ git init
+$ git remote add origin {https://github....}
+
+# 소스 가져 오기 
+$ git pull origin master #remote의 소스 가져 오기 
+
+# 소스 업로드 하기 
+$ git add *
+$ git commit -m ""
+$ git push --set-upstream origin master
+
+```
+> [git 자동 완성 트릭](https://github.com/progit/progit/blob/master/ko/02-git-basics/01-chapter2.markdown#%EC%9E%90%EB%8F%99%EC%99%84%EC%84%B1) 
 ---
 # 추천 유틸 
 
