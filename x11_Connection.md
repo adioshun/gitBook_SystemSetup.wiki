@@ -1,5 +1,7 @@
 ## 5. X11 Forwarding
 
+> [중요] **xmanager**사용시 하기 설정 상관 없이 GUI실행 가능 
+
 > Docker에서 x11접속은 [여기](https://github.com/adioshun/System_Setup/wiki/3_Docker-Setup#docker%EC%97%90%EC%84%9C-guix11-%EC%8B%A4%ED%96%89%ED%95%98%EA%B8%B0)랑 [여기ROS Wiki: Dokcer Tutorial/GUI](http://wiki.ros.org/docker/Tutorials/GUI)참고
 
 ```bash
