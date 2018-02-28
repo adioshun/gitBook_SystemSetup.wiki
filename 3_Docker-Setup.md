@@ -113,7 +113,7 @@ sudo docker run -i -t -p 2222:2222 -p 8585:8585 --volume /home/adioshun/docker:/
 sudo nvidia-docker run -i -t -p 2222:2222 -p 8585:8585 --volume /home/adioshun/docker:/root --name 'Ubuntu' ubuntu /bin/bash 
 ```
 
-> [x11 실행하기](https://github.com/adioshun/System_Setup/wiki/3_Docker-Setup#docker%EC%97%90%EC%84%9C-guix11-%EC%8B%A4%ED%96%89%ED%95%98%EA%B8%B0)
+> GUI사용 : xmamager 사용시 하기 설정 필요 없이 실행 가능 
 
 > VM에서실행시 `firewall ingress/egress` 설정필요, [[AWS 포트 개방하기]](http://blog.naver.com/alice_k106/220340515017)
 
@@ -216,6 +216,8 @@ dcs
 ---
 
 # Docker에서 GUI(x11) 실행하기 
+
+> [중요] xmamager 사용시 하기 설정 필요 없이 실행 가능 
 
 [Using GUI's with Docker](http://wiki.ros.org/docker/Tutorials/GUI)
 
