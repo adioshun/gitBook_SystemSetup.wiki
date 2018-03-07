@@ -15,8 +15,7 @@ vi /root/.jupyter/jupyter_notebook_config.py
 ```
 `jupyter_notebook_config.py` 설정파일
 ```
-import os
-from IPython.lib import passwd
+# -*- coding: utf-8 -*- 
 
 c.NotebookApp.ip = '*'  #L158
 c.NotebookApp.open_browser = False # L201 원격접속으로 활용할 것이기 때문에 비활성화 시켰다.
