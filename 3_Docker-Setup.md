@@ -114,7 +114,7 @@ sudo nvidia-docker run -i -t -p 2222:2222 -p 8585:8585 --volume /home/adioshun/d
 sudo docker --runtime=nvidia -it 
 ```
 
-> GUI사용 : xmamager 사용시 하기 설정 필요 없이 실행 가능 
+> nvidia 도커 실행시 `nvcc --version`확인후 `echo "export PATH=/usr/local/cuda/bin/:\$PATH; export LD_LIBRARY_PATH=/usr/local/cuda/lib64/:\$LD_LIBRARY_PATH; " >>~/.bashrc && source ~/.bashrc` 설정
 
 > VM에서실행시 `firewall ingress/egress` 설정필요, [[AWS 포트 개방하기]](http://blog.naver.com/alice_k106/220340515017)
 
