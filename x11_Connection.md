@@ -27,6 +27,16 @@
 
 > Docker에서 x11접속은 [여기](https://github.com/adioshun/System_Setup/wiki/3_Docker-Setup#docker%EC%97%90%EC%84%9C-guix11-%EC%8B%A4%ED%96%89%ED%95%98%EA%B8%B0)랑 [여기ROS Wiki: Dokcer Tutorial/GUI](http://wiki.ros.org/docker/Tutorials/GUI)참고
 
+## 도커 실행 
+```bash
+- docker run -it --rm \
+   --net host \ 
+   --env="DISPLAY" \
+   --volume "$HOME/.Xauthority:/root/.Xauthority:rw" \
+   {Docker Image ID} /bin/bash
+```
+
+
 ```bash
 apt-get update
 apt install x11-xserver-utils
