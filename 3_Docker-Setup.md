@@ -111,6 +111,7 @@ docker images
 docker run -i -t --name Ubuntu ubuntu /bin/bash
 sudo docker run -i -t -p 2222:2222 -p 8585:8585 --volume /home/adioshun/docker:/root --name 'Ubuntu' ubuntu /bin/bash 
 sudo nvidia-docker run -i -t -p 2222:2222 -p 8585:8585 --volume /home/adioshun/docker:/root --name 'Ubuntu' ubuntu /bin/bash 
+sudo docker --runtime=nvidia -it 
 ```
 
 > GUI사용 : xmamager 사용시 하기 설정 필요 없이 실행 가능 
