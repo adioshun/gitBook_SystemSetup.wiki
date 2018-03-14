@@ -206,3 +206,7 @@ apt-get install pycharm-community
     - `%debug test(10)`
 
 
+---
+
+[Vim-Python-IDE](https://github.com/jarolrod/vim-python-ide)
+
