@@ -187,4 +187,13 @@ apt-get install pycharm-community
 - PATH설정 : `sys.path.append('/workspace/mv3d/src')`
 
 
+## 디버깅 
+
+- 디버깅 시작 하고자 하는 부분에 추가 `from IPython.core.debugger import Tracer; Tracer()() `
+- 디버깅 모드 진입후 다음 명령어들 사용 
+    - n(ext) line and run this one 
+    - c(ontinue) running until next breakpoint
+    - q(uit) the debugger
+
+
 
