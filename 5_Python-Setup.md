@@ -189,11 +189,17 @@ apt-get install pycharm-community
 
 ## 디버깅 
 
+#### 가. Traccer()()이용 
+
 - 디버깅 시작 하고자 하는 부분에 추가 `from IPython.core.debugger import Tracer; Tracer()() `
 - 디버깅 모드 진입후 다음 명령어들 사용 
     - n(ext) line and run this one 
     - c(ontinue) running until next breakpoint
     - q(uit) the debugger
 
+#### 나. 쥬피터 노트북 셀 상단에 %%debug
+
+#### 다. 함수 앞에 `%debug {함수}` 
+    - `%debug test(10)`
 
 
