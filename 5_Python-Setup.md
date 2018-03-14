@@ -197,6 +197,8 @@ apt-get install pycharm-community
     - c(ontinue) running until next breakpoint
     - q(uit) the debugger
 
+- 추가 : `from IPython.core.debugger import Pdb; Pdb().set_trace()`
+
 #### 나. 쥬피터 노트북 셀 상단에 %%debug
 
 #### 다. 함수 앞에 `%debug {함수}` 
