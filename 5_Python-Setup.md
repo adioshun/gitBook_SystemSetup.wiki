@@ -206,6 +206,13 @@ apt-get install pycharm-community
     - `%debug test(10)`
 
 
+--- 
+## pyqt & QT Designer
+
+```
+conda install pyqt
+apt-get install qt4-designer
+```
 ---
 
 [Vim-Python-IDE](https://github.com/jarolrod/vim-python-ide)
