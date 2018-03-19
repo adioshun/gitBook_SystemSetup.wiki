@@ -210,7 +210,7 @@ apt-get install pycharm-community
 ## pyqt & QT Designer
 
 ```
-conda install pyqt
+apt-get install python-qt4 # conda install pyqt
 apt-get install qt4-designer
 ./designer-qt4
 ```
