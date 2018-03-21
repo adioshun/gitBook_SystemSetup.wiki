@@ -214,6 +214,11 @@ apt-get install python-qt4 # conda install pyqt
 apt-get install qt4-designer
 ./designer-qt4
 ```
+
+conda이용 설치
+```
+conda install -c dsdale24 pyqt5 #python2.7 용
+
 ---
 
 [Vim-Python-IDE](https://github.com/jarolrod/vim-python-ide)
