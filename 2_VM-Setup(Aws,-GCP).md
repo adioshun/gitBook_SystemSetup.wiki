@@ -114,7 +114,9 @@ sshfs root@211.112.123.123:/home/backup /mybackup -o allow_other #root 이외의
 - Docker에서 접속시 `docker run -it --cap-add SYS_ADMIN --cap-add MKNOD --device=/dev/fuse --security-opt apparmor:unconfined` 
 
 
-### 4.4 [Mountain Duck](https://mountainduck.io)
+### 4.4 windows-Ubuntu 
+
+- [CIFS 유틸리티 이용](http://goproprada.tistory.com/198)
 
 
 
