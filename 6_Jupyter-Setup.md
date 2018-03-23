@@ -48,6 +48,7 @@ conda install nb_conda -c conda-forge
 ```
 > UnsatisfiableError: [solved](https://github.com/ContinuumIO/anaconda-issues/issues/1423)
 
+- [K3D-jupyter](https://github.com/K3D-tools/K3D-jupyter): Jupyter notebook extension for 3D visualization.
 
 ##### Unofficial:[ref](https://jupyter-contrib-nbextensions.readthedocs.io/en/latest/install.html)
 ```
@@ -102,6 +103,8 @@ python2 -m ipykernel install --user
 2. new - tensorboard
 3. 자동으로 실행되거나 run에 가면 실행시킨 tensorboard로 이동할 수 있습니다.
 ```
+
+
 
 #### 2. Python 용 R 설치 \(/w conda\)
 
