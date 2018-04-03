@@ -13,12 +13,17 @@
 		- `wget -O- https://bit.ly/glances | /bin/bash` [[홈페이지]](https://pypi.python.org/pypi/Glances)
 	- intel-gpu-tools : `sudo apt-get install intel-gpu-tools`, `intel_gpu_top`
 
+
+
 ![](http://i.imgur.com/XjyHkIF.png)
 
-- Job Monitoring and notification 
-	- [Hyperdash](https://hyperdash.io/): `pip install hyperdash && hyperdash login`
+## 학습 모니터링 
+- 앱기반 : [Hyperdash](https://hyperdash.io/), `pip install hyperdash && hyperdash login`
+- 웹기반 : [LabNotebook](https://github.com/henripal/labnotebook)
 
-![](http://i.imgur.com/QCEGtYx.png)
+|![](http://i.imgur.com/QCEGtYx.png)|![](https://github.com/henripal/labnotebook/raw/master/nbs/img/labnotebook.gif)|
+|-|-|
+|Hyperdash|LabNotebook|
 
 ---
 
