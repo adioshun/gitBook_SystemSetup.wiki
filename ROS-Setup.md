@@ -126,6 +126,19 @@ cp -r velodyne* ./src
 catkin_make -j8
 source ./devel/setup.bash
 ```
+OR 
+
+```
+# INDIGO VERSION
+apt-get install ros-indigo-velodyne
+apt-get install git
+cd ~/catkin_ws/src/ && git clone https://github.com/ros-drivers/velodyne.git
+cd velodyne/
+rosdep install --from-paths ./ --ignore-src --rosdistro indigo -y
+cd ~/catkin_ws/ && catkin_make
+```
+> ref : [velodyne-ROS wiki](http://wiki.ros.org/velodyne/Tutorials/Getting%20Started%20with%20the%20Velodyne%20VLP16)
+
 ---
 
 # Autoware
