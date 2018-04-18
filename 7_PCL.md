@@ -22,24 +22,7 @@ dpkg -i PCL-1.8.0-Linux.deb
 - [Python bindings for the Point Cloud Library](http://pointclouds.org/news/tags/python)
 - 요구 사항 : `Python 2.7.6, 3.4.0, 3.5.2`, `pcl 1.7.0`, `Cython`
 
-## apt 설치 #1 (실패)
-```
-apt-get install libpcl-dev
-apt-get install python-pcl
-```
 
-## apt 설치 #2
-```
-sudo add-apt-repository ppa:v-launchpad-jochen-sprickerhof-de/pcl
-sudo apt-get update
-sudo apt-get install libpcl-all
-```
-
-## conda 설치 (성공, ROS충돌 위험)
-
-```
-conda install -c https://conda.anaconda.org/ccordoba12 python-pcl
-```
 ## python-pcl 설치 #1 (성공)
 
 ```
@@ -66,6 +49,13 @@ sudo make clean
 sudo make all
 sudo python setup.py install
 ```
+
+## conda 설치 (성공, ROS충돌 위험)
+
+```
+conda install -c https://conda.anaconda.org/ccordoba12 python-pcl
+```
+
 
 ## 2. 활용
 
