@@ -31,30 +31,29 @@ pip install cython==0.25.2
 pip install numpy
 git clone https://github.com/strawlab/python-pcl.git
 cd python-pcl
+
+## For python2
 python setup.py build_ext -i
 python setup.py install
 
-# python3 setup.py build
-# python3 setup.py install
-```
-> 참고 : [python-pcl, python 3, ubuntu 14.04](http://adamsteer.blogspot.kr/2016/01/python-pcl-python-3-ubuntu-1404.html)
-
-## python-pcl 설치 #2
-
-```
-git clone https://github.com/strawlab/python-pcl.git
-cd python-pcl
+## re-install 
 sudo python setup.py clean
 sudo make clean
 sudo make all
 sudo python setup.py install
-```
 
-## conda 설치 (성공, ROS충돌 위험)
+
+## For python3
+python3 setup.py build
+python3 setup.py install
+
+
+
 
 ```
-conda install -c https://conda.anaconda.org/ccordoba12 python-pcl
-```
+> 참고 : [python-pcl, python 3, ubuntu 14.04](http://adamsteer.blogspot.kr/2016/01/python-pcl-python-3-ubuntu-1404.html)
+
+> conda 설치 (성공, ROS충돌 위험) : `conda install -c https://conda.anaconda.org/ccordoba12 python-pcl`
 
 
 ## 2. 활용
