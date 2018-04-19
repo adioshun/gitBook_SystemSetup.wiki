@@ -61,12 +61,12 @@ conda install -c https://conda.anaconda.org/ccordoba12 python-pcl
 
 ```
 ## Download
+cd ~/catkin_ws/src
 git clone https://github.com/ros-perception/perception_pcl
-cp -r ./self-driving-car/datasets/udacity_launch/ ~/catkin_ws/src/
 
 ## Register {launch} with ROS via catkin_make.
 cd ~/catkin_ws
-catkin_make
+catkin_make 
 source ./devel/setup.sh
 
 ## Check
