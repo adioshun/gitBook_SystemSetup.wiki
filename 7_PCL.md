@@ -57,12 +57,13 @@ conda install -c https://conda.anaconda.org/ccordoba12 python-pcl
 
 ## 3. PCL for ROS
 
-### 3.1 Source 설치
+### 3.1 Source 설치 (ubuntu 14)
 
 ```
 ## Download
 cd ~/catkin_ws/src
 git clone https://github.com/ros-perception/perception_pcl
+rosdep install --from-paths ./ --ignore-src --rosdistro indigo -y
 
 ## Register {launch} with ROS via catkin_make.
 cd ~/catkin_ws
