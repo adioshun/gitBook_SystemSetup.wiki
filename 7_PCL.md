@@ -1,16 +1,14 @@
-# PCL 설치 
+# 1. PCL for C++ 설치 
 
-## apt 설치 (접속에러)
-- [공식 설치 가이드](http://pointclouds.org/downloads/linux.html) : 동작 안함
+## 1.1 apt 설치 [[공식 설치 가이드]](http://pointclouds.org/downloads/linux.html) 
 ```
 add-apt-repository ppa:v-launchpad-jochen-sprickerhof-de/pcl
 apt-get update
 apt-get install libpcl-all
 ```
-> [에러] add-apt-repository command not found
-> - `apt-get install software-properties-common python-software-properties`
+> [에러] add-apt-repository command not found -> `apt-get install software-properties-common python-software-properties`
 
-## 패키지 설치 
+## 1.2 deb 설치 
 ```
 wget https://www.dropbox.com/s/9llzm20pc4opdn9/PCL-1.8.0-Linux.deb?dl=0 #파일명 에서 `?dl=0`제거 
 dpkg -i PCL-1.8.0-Linux.deb
@@ -20,12 +18,12 @@ dpkg -i PCL-1.8.0-Linux.deb
 
 > [PLC for Ubuntu 16.4 & 17.10](https://askubuntu.com/questions/916260/how-to-install-point-cloud-library-v1-8-pcl-1-8-0-on-ubuntu-16-04-2-lts-for)
 
-# Python PCL 설치 
+
+# 2. PCL for Python 설치 
 - [Python bindings for the Point Cloud Library](http://pointclouds.org/news/tags/python)
 - 요구 사항 : `Python 2.7.6, 3.4.0, 3.5.2`, `pcl 1.7.0`, `Cython`
 
-
-## python-pcl 설치 #1 (성공)
+## 2.1 apt 설치
 
 ```
 apt-get install build-essential
@@ -48,17 +46,19 @@ sudo python setup.py install
 ## For python3
 python3 setup.py build
 python3 setup.py install
-
-
-
-
 ```
+
 > 참고 : [python-pcl, python 3, ubuntu 14.04](http://adamsteer.blogspot.kr/2016/01/python-pcl-python-3-ubuntu-1404.html)
 
-> conda 설치 (성공, ROS충돌 위험) : `conda install -c https://conda.anaconda.org/ccordoba12 python-pcl`
+### 2.2 conda 설치 (ROS충돌 위험) 
+```
+conda install -c https://conda.anaconda.org/ccordoba12 python-pcl
+```
 
 ---
-## VALIDATION
+## 3. VALIDATION 
+
+### 3.1 PCL for C++
 
 ```
 cd ~
@@ -110,3 +110,9 @@ Test:
 
 Output -> hello, world!
 
+### 3.2 PCL for Python
+
+```
+python
+import pcl
+```
