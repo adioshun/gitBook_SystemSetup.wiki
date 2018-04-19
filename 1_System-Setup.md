@@ -56,9 +56,12 @@ sudo curl -L https://raw.github.com/robbyrussell/oh-my-zsh/master/tools/install.
 apt-get install tmux
 tmux new -s <원하는 이름>
 ```
+- 창 나누기 Ctrl + b, " (새로) Ctrl + b, % (가로) 
+- Ctrl + b, 방향키 : 화면 이동
+- 창 이동 Ctrl + b, o(알파벳)
+- zoom ctrl+ b, z
 
-	- Ctrl+j를 누른 후에 | 를 누르면 좌우로 분할되고
-	- Ctrl+j를 누른 후에 - 를 누르면 상하로 분할됩니다.,
+출처: http://kaos119.tistory.com/113 [기다리면 먹는거다]
 	- 미리 창 분활 해놓기 : [Tmuxinator](https://github.com/tmuxinator/tmuxinator)
 
 출처: http://code4rain.tistory.com/1169527180 [codeRain's Life Blog]
@@ -87,6 +90,38 @@ set -g status-justify centre
 
 
 ```
+```
+# Use mouse for 2.6+
+set -g mouse on
+
+setw -g mode-keys vi
+
+# Use Alt-arrow keys without prefix key to switch panes
+bind -n M-Left select-pane -L
+bind -n M-Right select-pane -R
+bind -n M-Up select-pane -U
+bind -n M-Down select-pane -D
+
+# Shift arrow to switch windows
+bind -n S-Left  previous-window
+bind -n S-Right next-window
+
+# scrollback buffer size increase
+set -g history-limit 100000
+
+# change window order
+bind-key -n C-S-Left swap-window -t -1
+bind-key -n C-S-Right swap-window -t +1
+
+# disable window name auto change
+set-option -g allow-rename off
+
+# bar color
+set -g status-bg black
+set -g status-fg white
+```
+
+
 
 ```
 # Use mouse for 1.8
