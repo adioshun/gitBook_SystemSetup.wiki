@@ -18,6 +18,8 @@ dpkg -i PCL-1.8.0-Linux.deb
 
 > 출처 : [POINT CLOUD LIBRARY ON UBUNTU 16.04 LTS](https://larrylisky.com/2016/11/03/point-cloud-library-on-ubuntu-16-04-lts/)
 
+> [PLC for Ubuntu 16.4 & 17.10](https://askubuntu.com/questions/916260/how-to-install-point-cloud-library-v1-8-pcl-1-8-0-on-ubuntu-16-04-2-lts-for)
+
 # Python PCL 설치 
 - [Python bindings for the Point Cloud Library](http://pointclouds.org/news/tags/python)
 - 요구 사항 : `Python 2.7.6, 3.4.0, 3.5.2`, `pcl 1.7.0`, `Cython`
@@ -55,4 +57,56 @@ python3 setup.py install
 
 > conda 설치 (성공, ROS충돌 위험) : `conda install -c https://conda.anaconda.org/ccordoba12 python-pcl`
 
+---
+## VALIDATION
+
+```
+cd ~
+mkdir pcl-test && cd pcl-test
+```
+
+Create a CMakeLists.txt file:
+
+```
+cmake_minimum_required(VERSION 2.8 FATAL_ERROR)
+project(pcl-test)
+find_package(PCL 1.2 REQUIRED)
+
+include_directories(${PCL_INCLUDE_DIRS})
+link_directories(${PCL_LIBRARY_DIRS})
+add_definitions(${PCL_DEFINITIONS})
+
+add_executable(pcl-test main.cpp)
+target_link_libraries(pcl-test ${PCL_LIBRARIES})
+
+SET(COMPILE_FLAGS "-std=c++11")
+add_definitions(${COMPILE_FLAGS})
+```
+
+Create a main.cpp file:
+
+```
+#include <iostream>
+
+int main() {
+    std::cout << "hello, world!" << std::endl;
+    return (0);
+}
+```
+
+Compile:
+
+```
+mkdir build && cd build
+cmake ..
+make
+```
+
+Test: 
+
+```
+./pcl-test
+``` 
+
+Output -> hello, world!
 
