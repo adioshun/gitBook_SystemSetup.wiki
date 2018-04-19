@@ -205,7 +205,7 @@ endif
 " 컬러 스킴 사용
 colorscheme jellybeans
 ```
-
+> color schem dir : `/usr/share/vim/vimNN/colors`
 
 ## github 키 등록 
 
