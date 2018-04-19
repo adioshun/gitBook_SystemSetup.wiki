@@ -60,14 +60,20 @@ conda install -c https://conda.anaconda.org/ccordoba12 python-pcl
 ### 3.1 Source 설치
 
 ```
+## Download
 git clone https://github.com/ros-perception/perception_pcl
+cp -r ./self-driving-car/datasets/udacity_launch/ ~/catkin_ws/src/
 
+## Register {launch} with ROS via catkin_make.
+cd ~/catkin_ws
+catkin_make
+source ./devel/setup.sh
 
+## Check
+rospack profile
+rospack list | grep {velodyne}
+rospack find {}
 ```
-
-
-
-
 
 ## 4. VALIDATION 
 
