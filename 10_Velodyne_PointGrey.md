@@ -39,4 +39,8 @@ FlyCapture2Test
 
 > [Getting Started with FlyCapture 2.x and Linux](https://www.ptgrey.com/tan/10548)
 
+## PointGrey for Python 
 
+pip install pyflycap2
+
+> [PyFlyCap2](https://matham.github.io/pyflycap2/index.html)
