@@ -47,3 +47,7 @@ pip install pyflycap2
 
 
 > error : Failed to start with error: PointGreyCamera::start Failed to start capture | FlyCapture2::ErrorType 33 Error starting isochronous stream. --> 
+
+7. Calibration 
+
+> 참고 : ROS 로봇 프로그래밍, 표윤석, 217p
