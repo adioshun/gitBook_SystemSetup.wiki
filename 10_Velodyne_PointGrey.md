@@ -24,7 +24,16 @@ To do this just add "raw1394" to the `/etc/modules` file.
 
 4. `sudo sh install_flycapture.sh`
 
-5. Run 
+5. Validation 
+```
+cp -R /usr/src/flycapture ~
+cd ~/flycapture/src/FlyCapture2Test
+make
+FlyCapture2Test
+```
+
+
+6. Run 
  - Applications -> Point Grey Research -> FlyCapture
  - `$ FlyCap2`
 
