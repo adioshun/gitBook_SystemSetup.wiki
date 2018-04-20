@@ -12,6 +12,8 @@ $ Veloview
 
 # PointGrey 
 
+> consistency error : Packet size 중간, Packet delay 높게, Jumbo packet(MTU) 최대
+
 1. Download : flycapture2-2.9.3.43-amd64-pkg.tgz [[Link]](https://www.ptgrey.com/support/downloads)
 
 2. Dependent Package 
