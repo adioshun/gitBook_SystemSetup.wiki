@@ -44,3 +44,6 @@ FlyCapture2Test
 pip install pyflycap2
 
 > [PyFlyCap2](https://matham.github.io/pyflycap2/index.html)
+
+
+> error : Failed to start with error: PointGreyCamera::start Failed to start capture | FlyCapture2::ErrorType 33 Error starting isochronous stream. --> 
