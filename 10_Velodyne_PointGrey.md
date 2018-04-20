@@ -1,1 +1,33 @@
-11
+# Velodyne
+
+$ Veloview 
+
+
+
+
+
+
+
+---
+
+# PointGrey 
+
+1. Download : flycapture2-2.9.3.43-amd64-pkg.tgz
+
+2. Dependent Package 
+ - Ubuntu 14.04: `sudo apt-get install libraw1394-11 libgtkmm-2.4-1c2a libglademm-2.4-1c2a libgtkglextmm-x11-1.2-dev libgtkglextmm-x11-1.2 libusb-1.0-0 libglademm-2.4-dev`
+ - Ubuntu 12.04: `sudo apt-get install libraw1394-11 libgtk2.0-0 libgtkmm-2.4-dev libglademm-2.4-dev libgtkglextmm-x11-1.2-dev libusb-1.0-0 libglademm-2.4-dev`
+
+3. raw1394
+After installing raw1394 you may need to add the raw1394 module to be loaded on start.
+To do this just add "raw1394" to the `/etc/modules` file.
+
+4. `sudo sh install_flycapture.sh`
+
+5. Run 
+ - Applications -> Point Grey Research -> FlyCapture
+ - `$ FlyCap2`
+
+> [Getting Started with FlyCapture 2.x and Linux](https://www.ptgrey.com/tan/10548)
+
+
