@@ -158,7 +158,7 @@ http://wiki.ros.org/camera_calibration/Tutorials/MonocularCalibration
 
 ### 3.2 swyphcosmo의 방법 
 
-> 출처 : Camera and LIDAR Calibration and Visualization in ROS: [깃허브](https://github.com/swyphcosmo/ros-camera-lidar-calibration), [youtube](https://www.youtube.com/watch?v=Zc4Ev_ggHIA), [한글정리](http://dragonitecio.tistory.com/335?category=677388)
+> 출처 : Camera and LIDAR Calibration and Visualization in ROS: [깃허브](https://github.com/swyphcosmo/ros-camera-lidar-calibration), [youtube](https://www.youtube.com/watch?v=Zc4Ev_ggHIA)
 
 Vagrant제공 
 
