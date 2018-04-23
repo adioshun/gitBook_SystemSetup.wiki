@@ -12,7 +12,7 @@ $ Veloview
 ROS dependencies 설치 
 - In Jade: `$ sudo apt-get install ros-jade-velodyne`
 - In Indigo: `$ sudo apt-get install ros-indigo-velodyne`
-- In Kenetic: `$ sudo apt-get install ros-kinetic-velodyne`
+- In Kinetic: `$ sudo apt-get install ros-kinetic-velodyne`
 
 
 드라이버 설치 
@@ -30,8 +30,6 @@ OR
 
 ```
 # INDIGO VERSION
-apt-get install ros-indigo-velodyne
-apt-get install git
 cd ~/catkin_ws/src/ && git clone https://github.com/ros-drivers/velodyne.git
 cd velodyne/
 rosdep install --from-paths ./ --ignore-src --rosdistro indigo -y
