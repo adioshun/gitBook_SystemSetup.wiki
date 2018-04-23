@@ -141,7 +141,7 @@ http://wiki.ros.org/camera_calibration/Tutorials/MonocularCalibration
 
 ### 3.1 Ankitdhall의 방법
 
-> 출처 : [LiDAR-Camera Calibration using 3D-3D Point correspondences](https://arxiv.org/abs/1705.09785): 2017, [깃허브](https://github.com/ankitdhall/lidar_camera_calibration), [ROS(Kinetic)_lidar_camera_calibration](http://wiki.ros.org/lidar_camera_calibration)
+> 출처 : [LiDAR-Camera Calibration using 3D-3D Point correspondences, 2017](https://arxiv.org/abs/1705.09785):  [깃허브](https://github.com/ankitdhall/lidar_camera_calibration), [ROS(Kinetic)_lidar_camera_calibration](http://wiki.ros.org/lidar_camera_calibration)
 
 장비 : 카메라(Point Gray Blackfly or ZED camera) + Lidar (VLP-16 +)
 
@@ -152,4 +152,21 @@ http://wiki.ros.org/camera_calibration/Tutorials/MonocularCalibration
 - Slightly modified aruco_mapping 
 
 
+### 3.2. Hector 방식 (2017)
 
+[ROS packages related to calibration of robots and subsystems (cameras, LIDAR, kinematics)](https://github.com/tu-darmstadt-ros-pkg/hector_calibration)
+
+### 3.2 swyphcosmo의 방법 
+
+> 출처 : [깃허브](https://github.com/swyphcosmo/ros-camera-lidar-calibration), [youtube](https://www.youtube.com/watch?v=Zc4Ev_ggHIA)
+
+Vagrant제공 
+
+### 3.3 but의 방법
+
+> 출처 : Calibration of RGB Camera with Velodyne LiDAR, 2014: [깃허브](https://github.com/robofit/but_velodyne), [ROS(Hydro)_but_calibration_camera_velodyne](http://wiki.ros.org/but_calibration_camera_velodyne)
+
+요구사항
+- ROS Hydro
+- PCl 1.7 and
+- OpenCV 2.x library
