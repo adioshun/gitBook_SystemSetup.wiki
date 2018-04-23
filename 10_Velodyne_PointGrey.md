@@ -9,11 +9,36 @@ $ Veloview
 
 ### 1.2 Velodyne for ROS 
 
-드라이버 설치 
+ROS dependencies 설치 
 - In Jade: `$ sudo apt-get install ros-jade-velodyne`
 - In Indigo: `$ sudo apt-get install ros-indigo-velodyne`
 - In Kenetic: `$ sudo apt-get install ros-kinetic-velodyne`
 
+
+드라이버 설치 
+
+```
+cd 
+git clone https://github.com/ros-drivers/velodyne.git
+cd velodyne
+mkdir src
+cp -r velodyne* ./src
+catkin_make -j8
+source ./devel/setup.bash
+```
+OR 
+
+```
+# INDIGO VERSION
+apt-get install ros-indigo-velodyne
+apt-get install git
+cd ~/catkin_ws/src/ && git clone https://github.com/ros-drivers/velodyne.git
+cd velodyne/
+rosdep install --from-paths ./ --ignore-src --rosdistro indigo -y
+cd ~/catkin_ws/ && catkin_make
+```
+
+> ref : [velodyne-ROS wiki](http://wiki.ros.org/velodyne/Tutorials/Getting%20Started%20with%20the%20Velodyne%20VLP16)
 
 
 ### 1.3 Calibration in ROS
