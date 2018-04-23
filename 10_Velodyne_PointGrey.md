@@ -9,10 +9,27 @@ $ Veloview
 
 ### 1.2 Velodyne for ROS 
 
+드라이버 설치 
+- In Jade: `$ sudo apt-get install ros-jade-velodyne`
+- In Indigo: `$ sudo apt-get install ros-indigo-velodyne`
 
-### 1.3 Calibration 
 
-파일 위치 : `catkin_ws/src/velodyne/velodyne_pointcloud/params/VLP16db.yaml`
+
+### 1.3 Calibration in ROS
+
+we need to calibrate generate calibration data in YAML file. 
+
+The following command will generate the calibration data in a YAML file from the standard Velodyne XML file: `$ rosrun velodyne_pointcloud gen_calibration.py 32db.xml`
+- 파일 위치 : `catkin_ws/src/velodyne/velodyne_pointcloud/params/VLP16db.yaml`
+
+Launch the point cloud generation nodes from the raw data of LIDAR. 
+
+We have to mention the generated calibration YAML file along with the launch file: `$ roslaunch velodyne_pointcloud 32e_points.launch calibration:=/home/robot/32db.yaml`
+
+rviz 실행 : `$ rosrun rviz rviz -f velodyne`
+
+
+
 
 ---
 
