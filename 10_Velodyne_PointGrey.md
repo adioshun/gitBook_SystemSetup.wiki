@@ -1,4 +1,6 @@
-# Velodyne
+# Velodyne_PointGrey
+
+## 1. Velodyne
 
 $ Veloview 
 
@@ -10,8 +12,9 @@ $ Veloview
 
 ---
 
-# PointGrey 
+## 2. PointGrey 
 
+### 2.1 Installation 
 > consistency error : Packet size 중간, Packet delay 높게, Jumbo packet(MTU) 최대
 
 1. Download : flycapture2-2.9.3.43-amd64-pkg.tgz [[Link]](https://www.ptgrey.com/support/downloads)
@@ -41,7 +44,7 @@ FlyCapture2Test
 
 > [Getting Started with FlyCapture 2.x and Linux](https://www.ptgrey.com/tan/10548)
 
-## PointGrey for Python 
+### 2.2 PointGrey for Python 
 
 pip install pyflycap2
 
@@ -50,12 +53,12 @@ pip install pyflycap2
 
 > error : Failed to start with error: PointGreyCamera::start Failed to start capture | FlyCapture2::ErrorType 33 Error starting isochronous stream. --> 
 
-7. Calibration 
+### 2.3 Calibration 
 
 > 참고 : ROS 로봇 프로그래밍, 표윤석, 217p
 
 
-## Lidar + Camear Calibration 
+## 3. Lidar + Camear Calibration 
 
 > 출처 : [LiDAR-Camera Calibration using 3D-3D Point correspondences](https://arxiv.org/abs/1705.09785): 2017, [깃허브](https://github.com/ankitdhall/lidar_camera_calibration)
 
@@ -63,6 +66,10 @@ pip install pyflycap2
 
 목적 : The package finds a rotation and translation that transform all the points in the LiDAR frame to the (monocular) camera frame.
 
-설치 요구 사항 (Git의 `dependencies `폴더 참고 
+설치 요구 사항 (Git의 `dependencies `폴더 참고)
 - [aruco_ros](http://wiki.ros.org/aruco_ros) :  It provides real-time marker based 3D pose estimation using AR markers
 - Slightly modified aruco_mapping 
+
+### 3.2 설치 
+
+### A. 
