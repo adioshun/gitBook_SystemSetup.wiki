@@ -7,12 +7,9 @@
 
 $ Veloview 
 
-### 1.2 Velodyne for ROS 
+### 1.2 Velodyne for ROS  
 
-ROS dependencies 설치 
-- In Jade: `$ sudo apt-get install ros-jade-velodyne`
-- In Indigo: `$ sudo apt-get install ros-indigo-velodyne`
-- In Kinetic: `$ sudo apt-get install ros-kinetic-velodyne`
+ROS dependencies 설치 : `$ sudo apt-get install ros-kinetic-velodyne`  # kinetic버젼 용
 
 
 드라이버 설치 
