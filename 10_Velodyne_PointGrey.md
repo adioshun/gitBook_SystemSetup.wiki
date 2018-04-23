@@ -9,10 +9,12 @@ $ Veloview
 
 ### 1.2 Velodyne for ROS  
 
-ROS dependencies 설치 : `$ sudo apt-get install ros-kinetic-velodyne`  # kinetic버젼 용
+#### A. ROS dependencies 설치 
+
+`$ sudo apt-get install ros-kinetic-velodyne`  # kinetic버젼 용
 
 
-드라이버 설치 
+#### B. 드라이버 설치 
 
 ```
 cd 
