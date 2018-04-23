@@ -55,6 +55,12 @@ pip install pyflycap2
 
 ### 2.3 Calibration 
 
+```
+$ sudo apt-get install ros-indigo-camera-calibration
+$ rosrun uvc_camera uvc_camera_node
+$ rostopic echo /camera_info
+```
+
 > 참고 : ROS 로봇 프로그래밍, 표윤석, 217p
 
 
