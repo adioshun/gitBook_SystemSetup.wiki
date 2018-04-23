@@ -12,6 +12,7 @@ $ Veloview
 드라이버 설치 
 - In Jade: `$ sudo apt-get install ros-jade-velodyne`
 - In Indigo: `$ sudo apt-get install ros-indigo-velodyne`
+- In Kenetic: `$ sudo apt-get install ros-kinetic-velodyne`
 
 
 
