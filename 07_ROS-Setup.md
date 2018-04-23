@@ -116,50 +116,6 @@ qtcreator
 
 ---
 
-# 3rd Party Package Installation 
-## 1. velodyne 
-
-```
-cd 
-git clone https://github.com/ros-drivers/velodyne.git
-cd velodyne
-mkdir src
-cp -r velodyne* ./src
-catkin_make -j8
-source ./devel/setup.bash
-```
-OR 
-
-```
-# INDIGO VERSION
-apt-get install ros-indigo-velodyne
-apt-get install git
-cd ~/catkin_ws/src/ && git clone https://github.com/ros-drivers/velodyne.git
-cd velodyne/
-rosdep install --from-paths ./ --ignore-src --rosdistro indigo -y
-cd ~/catkin_ws/ && catkin_make
-```
-> ref : [velodyne-ROS wiki](http://wiki.ros.org/velodyne/Tutorials/Getting%20Started%20with%20the%20Velodyne%20VLP16)
-
-## 2. PointGrey
-
-```
-# INDIGO VERSION
-sudo apt-get install ros-indigo-pointgrey-camera-driver
-cd ~/catkin_ws/src/ && git clone https://github.com/ros-drivers/pointgrey_camera_driver.git
-cd pointgrey_camera_driver
-rosdep install --from-paths ./ --ignore-src --rosdistro indigo -y
-cd ~/catkin_ws/ && catkin_make
-```
-
-List detected cameras:`rosrun pointgrey_camera_driver list_cameras`
-
-Launch camera: `roslaunch pointgrey_camera_driver camera.launch`
-
-
-
----
-
 # Autoware
 
 ## 1. 설치
