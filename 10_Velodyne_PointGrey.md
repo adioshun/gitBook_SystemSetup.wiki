@@ -130,7 +130,7 @@ rosrun uvc_camera uvc_camera_node
 rostopic echo /camera_info  #칼리브레이션 정보 D,K,R,P 확인
 ```
 
-> 참고 : [ROS 로봇 프로그래밍, 표윤석, 217p], [[How to Calibrate a Monocular Camera]](http://library.isr.ist.utl.pt/docs/roswiki/camera_calibration(2f)Tutorials(2f)MonocularCalibration.html)
+> 참고 : [ROS 로봇 프로그래밍, 표윤석, 217p], [[How to Calibrate a Monocular Camera]](http://library.isr.ist.utl.pt/docs/roswiki/camera_calibration(2f)Tutorials(2f)MonocularCalibration.html), [[ROS_camera_calibration]](http://wiki.ros.org/camera_calibration)
 
 
 ## 3. Lidar + Camear Calibration 
