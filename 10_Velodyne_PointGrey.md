@@ -130,12 +130,18 @@ rosrun uvc_camera uvc_camera_node
 rostopic echo /camera_info  #칼리브레이션 정보 D,K,R,P 확인
 ```
 
-> 참고 : [ROS 로봇 프로그래밍, 표윤석, 217p], [[How to Calibrate a Monocular Camera]](http://library.isr.ist.utl.pt/docs/roswiki/camera_calibration(2f)Tutorials(2f)MonocularCalibration.html), [[ROS_camera_calibration]](http://wiki.ros.org/camera_calibration)
+> 참고 : [ROS 로봇 프로그래밍, 표윤석, 217p], [[How to Calibrate a Monocular Camera]](http://wiki.ros.org/camera_calibration/Tutorials/MonocularCalibration), [[ROS_camera_calibration]](http://wiki.ros.org/camera_calibration)
 
+
+http://wiki.ros.org/camera_calibration/Tutorials/MonocularCalibration
+
+--- 
 
 ## 3. Lidar + Camear Calibration 
 
-> 출처 : [LiDAR-Camera Calibration using 3D-3D Point correspondences](https://arxiv.org/abs/1705.09785): 2017, [깃허브](https://github.com/ankitdhall/lidar_camera_calibration)
+### 3.1 Ankitdhall의 방법
+
+> 출처 : [LiDAR-Camera Calibration using 3D-3D Point correspondences](https://arxiv.org/abs/1705.09785): 2017, [깃허브](https://github.com/ankitdhall/lidar_camera_calibration), [ROS(Kinetic)_lidar_camera_calibration](http://wiki.ros.org/lidar_camera_calibration)
 
 장비 : 카메라(Point Gray Blackfly or ZED camera) + Lidar (VLP-16 +)
 
@@ -145,6 +151,5 @@ rostopic echo /camera_info  #칼리브레이션 정보 D,K,R,P 확인
 - [aruco_ros](http://wiki.ros.org/aruco_ros) :  It provides real-time marker based 3D pose estimation using AR markers
 - Slightly modified aruco_mapping 
 
-### 3.2 설치 
 
-### A. 
+
