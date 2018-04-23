@@ -53,3 +53,16 @@ pip install pyflycap2
 7. Calibration 
 
 > 참고 : ROS 로봇 프로그래밍, 표윤석, 217p
+
+
+## Lidar + Camear Calibration 
+
+> 출처 : [LiDAR-Camera Calibration using 3D-3D Point correspondences](https://arxiv.org/abs/1705.09785): 2017, [깃허브](https://github.com/ankitdhall/lidar_camera_calibration)
+
+장비 : 카메라(Point Gray Blackfly or ZED camera) + Lidar (VLP-16 +)
+
+목적 : The package finds a rotation and translation that transform all the points in the LiDAR frame to the (monocular) camera frame.
+
+설치 요구 사항 (Git의 `dependencies `폴더 참고 
+- [aruco_ros](http://wiki.ros.org/aruco_ros) :  It provides real-time marker based 3D pose estimation using AR markers
+- Slightly modified aruco_mapping 
