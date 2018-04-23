@@ -2,17 +2,23 @@
 
 ## 1. Velodyne
 
+[velodyne](http://wiki.ros.org/velodyne)
+
+
 $ Veloview 
 
+### 1.2 Velodyne for ROS 
 
 
+### 1.3 Calibration 
 
-
-
+파일 위치 : `catkin_ws/src/velodyne/velodyne_pointcloud/params/VLP16db.yaml`
 
 ---
 
 ## 2. PointGrey 
+
+BFLY-PGE-31S4C-C
 
 ### 2.1 Installation 
 > consistency error : Packet size 중간, Packet delay 높게, Jumbo packet(MTU) 최대
@@ -52,6 +58,10 @@ pip install pyflycap2
 
 
 > error : Failed to start with error: PointGreyCamera::start Failed to start capture | FlyCapture2::ErrorType 33 Error starting isochronous stream. --> 
+
+### 2.4 PointGrey for ROS
+
+[pointgrey_camera_driver](http://wiki.ros.org/pointgrey_camera_driver)
 
 ### 2.3 Calibration 
 
