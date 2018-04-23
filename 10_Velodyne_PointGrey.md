@@ -17,14 +17,19 @@ $ Veloview
 
 ### 1.3 Calibration in ROS
 
+
+
 we need to calibrate generate calibration data in YAML file. 
 
-The following command will generate the calibration data in a YAML file from the standard Velodyne XML file: `$ rosrun velodyne_pointcloud gen_calibration.py 32db.xml`
-- 파일 위치 : `catkin_ws/src/velodyne/velodyne_pointcloud/params/VLP16db.yaml`
+벨로다인에서 제공하는 XML포맷을 YAML포맷으로 변경 `$ rosrun velodyne_pointcloud gen_calibration.py 32db.xml`
+- The following command will generate the calibration data in a YAML file from the standard Velodyne XML file: 
+- 파일 위치(??) : `catkin_ws/src/velodyne/velodyne_pointcloud/params/VLP16db.yaml`
 
-Launch the point cloud generation nodes from the raw data of LIDAR. 
+`my_calibration.yaml`이름으로 저장 ` $ rosrun velodyne_pointcloud gen_calibration.py 32db.xml my_calibration.yaml`
+- Save generated 32E calibration data in my_calibration.yaml.
 
-We have to mention the generated calibration YAML file along with the launch file: `$ roslaunch velodyne_pointcloud 32e_points.launch calibration:=/home/robot/32db.yaml`
+런쳐 실행시 칼리브레이션 파일 지정  `$ roslaunch velodyne_pointcloud 32e_points.launch calibration:=/home/robot/32db.yaml`
+- We have to mention the generated calibration YAML file along with the launch file:
 
 rviz 실행 : `$ rosrun rviz rviz -f velodyne`
 
